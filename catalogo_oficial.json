@@ -1,0 +1,1706 @@
+{
+  "version": 1,
+  "actualizadoEn": "2026-12-18",
+  "baseImagenesUrl": "https://raw.githubusercontent.com/TU_USUARIO/bestiario-catalogo/main/imagenes/",
+  "notas": "Sube este archivo a la raíz de tu repo público en GitHub. Para añadir fotos oficiales, guarda las imágenes WebP/JPG en la carpeta imagenes/ y escribe el nombre del archivo en imagenPortada (ej. panthera_onca.webp) o en galeria, e incrementa version.",
+  "especies": [
+    {
+      "nombreComun": "Anomalocaris",
+      "nombreCientifico": "Anomalocaris canadensis",
+      "reino": "Animalia",
+      "filo": "Arthropoda",
+      "clase": "Dinocaridida",
+      "orden": "Radiodonta",
+      "familia": "Anomalocarididae",
+      "dieta": "CARNIVORO",
+      "esExtinto": true,
+      "estadoConservacion": "PREHISTORICO",
+      "eraId": 1,
+      "aparicionMa": 515.0,
+      "extincionMa": 499.0,
+      "regionOrigen": "Mares de Laurentia (Lutitas de Burgess, Canadá)",
+      "habitat": "Arrecifes y fondos marinos cámbricos",
+      "longitudMetros": 1.0,
+      "alturaMetros": 0.25,
+      "pesoKg": 4.0,
+      "cubiertaCorporal": "Cutícula quitinosa flexible con lóbulos natatorios laterales",
+      "descripcionFisica": "Primer gran superdepredador de los océanos; poseía ojos compuestos pedunculados de gran agudeza visual, dos apéndices frontales segmentados con espinas y una boca circular con placas radiales.",
+      "notasComportamiento": "Nadaba ondulando sus lóbulos laterales como una manta raya para capturar trilobites y presas de cuerpo blando.",
+      "tipoSilueta": "RADIODONTO",
+      "imagenPortada": "",
+      "galeria": [],
+      "ubicaciones": [
+        {
+          "etiqueta": "Lutitas de Burgess (Canadá)",
+          "latitud": 51.44,
+          "longitud": -116.47,
+          "esFosil": true
+        }
+      ]
+    },
+    {
+      "nombreComun": "Cameroceras",
+      "nombreCientifico": "Cameroceras trentonense",
+      "reino": "Animalia",
+      "filo": "Mollusca",
+      "clase": "Cephalopoda",
+      "orden": "Endocerida",
+      "familia": "Endoceratidae",
+      "dieta": "CARNIVORO",
+      "esExtinto": true,
+      "estadoConservacion": "PREHISTORICO",
+      "eraId": 2,
+      "aparicionMa": 470.0,
+      "extincionMa": 444.0,
+      "regionOrigen": "Mares epicontinentales de Laurentia y Báltica",
+      "habitat": "Océanos abiertos y plataformas continentales",
+      "longitudMetros": 6.0,
+      "alturaMetros": 0.65,
+      "pesoKg": 450.0,
+      "cubiertaCorporal": "Concha cónica recta (ortocono) calcárea con cámaras de flotación",
+      "descripcionFisica": "Cefalópodo gigante con una larga concha cónica rígida dividida en cámaras conectadas por un sifúnculo, tentáculos musculosos y un pico córneo capaz de triturar caparazones.",
+      "notasComportamiento": "Depredador de emboscada que regulaba su flotabilidad mediante gas y líquido dentro de las cámaras de su concha.",
+      "tipoSilueta": "ORTOCONO",
+      "imagenPortada": "",
+      "galeria": [],
+      "ubicaciones": [
+        {
+          "etiqueta": "Formación Trenton (EE. UU.)",
+          "latitud": 43.27,
+          "longitud": -75.15,
+          "esFosil": true
+        },
+        {
+          "etiqueta": "Baltoscandia (Estonia)",
+          "latitud": 59.4,
+          "longitud": 24.75,
+          "esFosil": true
+        }
+      ]
+    },
+    {
+      "nombreComun": "Pterygotus",
+      "nombreCientifico": "Pterygotus anglicus",
+      "reino": "Animalia",
+      "filo": "Arthropoda",
+      "clase": "Merostomata",
+      "orden": "Eurypterida",
+      "familia": "Pterygotidae",
+      "dieta": "CARNIVORO",
+      "esExtinto": true,
+      "estadoConservacion": "PREHISTORICO",
+      "eraId": 3,
+      "aparicionMa": 428.0,
+      "extincionMa": 419.0,
+      "regionOrigen": "Mares costeros de Euramérica (Escocia y Norteamérica)",
+      "habitat": "Mares someros, estuarios y lagunas salobres",
+      "longitudMetros": 2.2,
+      "alturaMetros": 0.35,
+      "pesoKg": 45.0,
+      "cubiertaCorporal": "Exoesqueleto quitinoso escamoso y telson plano en forma de remo",
+      "descripcionFisica": "Uno de los mayores artrópodos acuáticos conocidos; contaba con grandes quelíceros dentados para atrapar peces primitivos, ojos compuestos frontales y patas posteriores adaptadas como remos.",
+      "notasComportamiento": "Nadador ágil que empleaba su cola ensanchada como timón y propulsor para emboscar peces acorazados.",
+      "tipoSilueta": "EURIPTERIDO",
+      "imagenPortada": "",
+      "galeria": [],
+      "ubicaciones": [
+        {
+          "etiqueta": "Angus / Escocia (Reino Unido)",
+          "latitud": 56.67,
+          "longitud": -2.9,
+          "esFosil": true
+        },
+        {
+          "etiqueta": "Estado de Nueva York (EE. UU.)",
+          "latitud": 42.95,
+          "longitud": -75.0,
+          "esFosil": true
+        }
+      ]
+    },
+    {
+      "nombreComun": "Dunkleosteus",
+      "nombreCientifico": "Dunkleosteus terrelli",
+      "reino": "Animalia",
+      "filo": "Chordata",
+      "clase": "Placodermi",
+      "orden": "Arthrodira",
+      "familia": "Dinichthyidae",
+      "dieta": "CARNIVORO",
+      "esExtinto": true,
+      "estadoConservacion": "PREHISTORICO",
+      "eraId": 4,
+      "aparicionMa": 382.0,
+      "extincionMa": 358.9,
+      "regionOrigen": "Mares poco profundos de Euramérica (Norteamérica y Europa)",
+      "habitat": "Océanos pelágicos y mares epicontinentales",
+      "longitudMetros": 6.0,
+      "alturaMetros": 1.4,
+      "pesoKg": 1000.0,
+      "cubiertaCorporal": "Placas óseas articuladas en cabeza y tórax; piel desnuda posterior",
+      "descripcionFisica": "Superdepredador acorazado sin dientes verdaderos; poseía dos pares de cuchillas óseas autoafilables capaces de generar una de las mordeduras más potentes entre los vertebrados.",
+      "notasComportamiento": "Podía abrir la mandíbula en 20 milisegundos generando succión para atraer presas cercanas.",
+      "tipoSilueta": "PLACODERMO",
+      "imagenPortada": "",
+      "galeria": [],
+      "ubicaciones": [
+        {
+          "etiqueta": "Esquisto de Cleveland (EE. UU.)",
+          "latitud": 41.4,
+          "longitud": -81.85,
+          "esFosil": true
+        },
+        {
+          "etiqueta": "Marruecos (Tafilalt)",
+          "latitud": 31.35,
+          "longitud": -4.3,
+          "esFosil": true
+        },
+        {
+          "etiqueta": "Polonia (Montañas de Santa Cruz)",
+          "latitud": 50.87,
+          "longitud": 20.63,
+          "esFosil": true
+        }
+      ]
+    },
+    {
+      "nombreComun": "Arthropleura",
+      "nombreCientifico": "Arthropleura armata",
+      "reino": "Animalia",
+      "filo": "Arthropoda",
+      "clase": "Diplopoda",
+      "orden": "Arthropleurida",
+      "familia": "Arthropleuridae",
+      "dieta": "HERBIVORO",
+      "esExtinto": true,
+      "estadoConservacion": "PREHISTORICO",
+      "eraId": 5,
+      "aparicionMa": 345.0,
+      "extincionMa": 299.0,
+      "regionOrigen": "Bosques pantanosos ecuatoriales de Euramérica",
+      "habitat": "Selvas carboníferas húmedas de licopodios y helechos",
+      "longitudMetros": 2.5,
+      "alturaMetros": 0.3,
+      "pesoKg": 50.0,
+      "cubiertaCorporal": "Exoesqueleto segmentado compuesto por unos 30 tergitos articulados",
+      "descripcionFisica": "El invertebrado terrestre más largo de todos los tiempos; su cuerpo aplanado y ancho estaba protegido por placas dorsales lobuladas y decenas de pares de patas.",
+      "notasComportamiento": "Se alimentaba de materia vegetal en descomposición, esporas y helechos en una atmósfera rica en oxígeno.",
+      "tipoSilueta": "MIRIAPODO",
+      "imagenPortada": "",
+      "galeria": [],
+      "ubicaciones": [
+        {
+          "etiqueta": "Cuenca del Sarre (Alemania)",
+          "latitud": 49.38,
+          "longitud": 6.99,
+          "esFosil": true
+        },
+        {
+          "etiqueta": "Northumberland (Reino Unido)",
+          "latitud": 55.43,
+          "longitud": -1.65,
+          "esFosil": true
+        }
+      ]
+    },
+    {
+      "nombreComun": "Dimetrodon",
+      "nombreCientifico": "Dimetrodon grandis",
+      "reino": "Animalia",
+      "filo": "Chordata",
+      "clase": "Synapsida",
+      "orden": "Pelycosauria",
+      "familia": "Sphenacodontidae",
+      "dieta": "CARNIVORO",
+      "esExtinto": true,
+      "estadoConservacion": "PREHISTORICO",
+      "eraId": 6,
+      "aparicionMa": 295.0,
+      "extincionMa": 272.0,
+      "regionOrigen": "Llanuras aluviales de Pangea (Texas y Oklahoma)",
+      "habitat": "Deltas fluviales y llanuras semiáridas",
+      "longitudMetros": 3.5,
+      "alturaMetros": 1.7,
+      "pesoKg": 250.0,
+      "cubiertaCorporal": "Piel glandular sin escamas con alta vela dorsal vascularizada",
+      "descripcionFisica": "Sinápsido depredador (más emparentado con los mamíferos que con los dinosaurios) dotado de una enorme vela dorsal sostenida por espinas neurales alargadas y dentición diferenciada.",
+      "notasComportamiento": "Su vela dorsal actuaba como intercambiador térmico para calentarse rápidamente al amanecer y cazar antes que sus presas.",
+      "tipoSilueta": "SINAPSIDO_VELA",
+      "imagenPortada": "",
+      "galeria": [],
+      "ubicaciones": [
+        {
+          "etiqueta": "Red Beds de Texas (EE. UU.)",
+          "latitud": 33.75,
+          "longitud": -99.1,
+          "esFosil": true
+        },
+        {
+          "etiqueta": "Oklahoma (EE. UU.)",
+          "latitud": 34.6,
+          "longitud": -98.4,
+          "esFosil": true
+        }
+      ]
+    },
+    {
+      "nombreComun": "Postosuchus",
+      "nombreCientifico": "Postosuchus kirkpatricki",
+      "reino": "Animalia",
+      "filo": "Chordata",
+      "clase": "Reptilia",
+      "orden": "Rauisuchia",
+      "familia": "Rauisuchidae",
+      "dieta": "CARNIVORO",
+      "esExtinto": true,
+      "estadoConservacion": "PREHISTORICO",
+      "eraId": 7,
+      "aparicionMa": 228.0,
+      "extincionMa": 201.5,
+      "regionOrigen": "Suroeste de Pangea (Formación Chinle, Norteamérica)",
+      "habitat": "Bosques ribereños y llanuras estacionales",
+      "longitudMetros": 4.5,
+      "alturaMetros": 1.5,
+      "pesoKg": 300.0,
+      "cubiertaCorporal": "Piel escamosa reforzada con hileras dorsales de osteodermos",
+      "descripcionFisica": "Arcosaurio pseudosuquio (linaje de los cocodrilos) con postura erguida, cráneo profundo similar al de un terópodo, patas traseras largas y cola robusta.",
+      "notasComportamiento": "Superdepredador dominante del Triásico Tardío capaz de desplazarse de forma bípeda o cuadrúpeda.",
+      "tipoSilueta": "RAUISUQUIO",
+      "imagenPortada": "",
+      "galeria": [],
+      "ubicaciones": [
+        {
+          "etiqueta": "Cantera Post / Texas (EE. UU.)",
+          "latitud": 33.19,
+          "longitud": -101.38,
+          "esFosil": true
+        },
+        {
+          "etiqueta": "Formación Chinle / Arizona (EE. UU.)",
+          "latitud": 34.98,
+          "longitud": -109.78,
+          "esFosil": true
+        }
+      ]
+    },
+    {
+      "nombreComun": "Allosaurus",
+      "nombreCientifico": "Allosaurus fragilis",
+      "reino": "Animalia",
+      "filo": "Chordata",
+      "clase": "Reptilia",
+      "orden": "Saurischia",
+      "familia": "Allosauridae",
+      "dieta": "CARNIVORO",
+      "esExtinto": true,
+      "estadoConservacion": "PREHISTORICO",
+      "eraId": 8,
+      "aparicionMa": 155.0,
+      "extincionMa": 145.0,
+      "regionOrigen": "Oeste de Norteamérica (Formación Morrison) y Europa",
+      "habitat": "Llanuras aluviales semiáridas con bosques galería",
+      "longitudMetros": 9.5,
+      "alturaMetros": 3.2,
+      "pesoKg": 2300.0,
+      "cubiertaCorporal": "Piel escamosa con crestas óseas rugosas sobre los ojos",
+      "descripcionFisica": "Terópodo carnívoro ágil con cráneo aligerado por grandes fenestras, crestas lacrimales sobre las órbitas, dientes aserrados curvados hacia atrás y brazos fuertes con tres garras.",
+      "notasComportamiento": "Depredador principal del Jurásico Superior que cazaba estegosaurios y jóvenes saurópodos.",
+      "tipoSilueta": "TEROPODO",
+      "imagenPortada": "",
+      "galeria": [],
+      "ubicaciones": [
+        {
+          "etiqueta": "Formación Morrison (EE. UU.)",
+          "latitud": 40.44,
+          "longitud": -109.23,
+          "esFosil": true
+        },
+        {
+          "etiqueta": "Formación Lourinhã (Portugal)",
+          "latitud": 39.24,
+          "longitud": -9.0,
+          "esFosil": true
+        }
+      ]
+    },
+    {
+      "nombreComun": "Tiranosaurio rex",
+      "nombreCientifico": "Tyrannosaurus rex",
+      "reino": "Animalia",
+      "filo": "Chordata",
+      "clase": "Reptilia",
+      "orden": "Saurischia",
+      "familia": "Tyrannosauridae",
+      "dieta": "CARNIVORO",
+      "esExtinto": true,
+      "estadoConservacion": "PREHISTORICO",
+      "eraId": 9,
+      "aparicionMa": 68.0,
+      "extincionMa": 66.0,
+      "regionOrigen": "Laramidia (oeste de América del Norte)",
+      "habitat": "Llanuras costeras subtropicales y bosques abiertos",
+      "longitudMetros": 12.3,
+      "alturaMetros": 3.9,
+      "pesoKg": 8800.0,
+      "cubiertaCorporal": "Piel escamosa reticulada con posibles filamentos dorsales",
+      "descripcionFisica": "Terópodo bípedo de cráneo masivo equilibrado por una cola larga y musculosa, extremidades anteriores reducidas de dos dedos y dientes gruesos diseñados para triturar hueso.",
+      "notasComportamiento": "Visión binocular avanzada, olfato altamente desarrollado y fuerza de mordida superior a los 35.000 newtons.",
+      "tipoSilueta": "TEROPODO",
+      "imagenPortada": "",
+      "galeria": [],
+      "ubicaciones": [
+        {
+          "etiqueta": "Formación Hell Creek / Montana (EE. UU.)",
+          "latitud": 47.55,
+          "longitud": -106.95,
+          "esFosil": true
+        },
+        {
+          "etiqueta": "Dakota del Sur (EE. UU.)",
+          "latitud": 45.2,
+          "longitud": -102.7,
+          "esFosil": true
+        },
+        {
+          "etiqueta": "Saskatchewan (Canadá)",
+          "latitud": 49.55,
+          "longitud": -108.85,
+          "esFosil": true
+        }
+      ]
+    },
+    {
+      "nombreComun": "Triceratops",
+      "nombreCientifico": "Triceratops horridus",
+      "reino": "Animalia",
+      "filo": "Chordata",
+      "clase": "Reptilia",
+      "orden": "Ornithischia",
+      "familia": "Ceratopsidae",
+      "dieta": "HERBIVORO",
+      "esExtinto": true,
+      "estadoConservacion": "PREHISTORICO",
+      "eraId": 9,
+      "aparicionMa": 68.0,
+      "extincionMa": 66.0,
+      "regionOrigen": "Laramidia (oeste de América del Norte)",
+      "habitat": "Llanuras aluviales y bosques costeros",
+      "longitudMetros": 8.5,
+      "alturaMetros": 3.0,
+      "pesoKg": 9000.0,
+      "cubiertaCorporal": "Piel gruesa con grandes escamas poligonales y gola ósea",
+      "descripcionFisica": "Dinosaurio ceratópsido cuadrúpedo equipado con una gola ósea maciza, dos largos cuernos supraorbitales, un cuerno nasal y un pico córneo seguido de baterías dentales cortantes.",
+      "notasComportamiento": "Utilizaba sus cuernos y gola tanto para defenderse de depredadores como en combates intraespecíficos.",
+      "tipoSilueta": "CERATOPSIDO",
+      "imagenPortada": "",
+      "galeria": [],
+      "ubicaciones": [
+        {
+          "etiqueta": "Formación Hell Creek / Montana (EE. UU.)",
+          "latitud": 47.3,
+          "longitud": -106.2,
+          "esFosil": true
+        },
+        {
+          "etiqueta": "Formación Lance / Wyoming (EE. UU.)",
+          "latitud": 43.3,
+          "longitud": -104.5,
+          "esFosil": true
+        },
+        {
+          "etiqueta": "Alberta (Canadá)",
+          "latitud": 50.75,
+          "longitud": -111.5,
+          "esFosil": true
+        }
+      ]
+    },
+    {
+      "nombreComun": "Titanoboa",
+      "nombreCientifico": "Titanoboa cerrejonensis",
+      "reino": "Animalia",
+      "filo": "Chordata",
+      "clase": "Reptilia",
+      "orden": "Squamata",
+      "familia": "Boidae",
+      "dieta": "CARNIVORO",
+      "esExtinto": true,
+      "estadoConservacion": "PREHISTORICO",
+      "eraId": 10,
+      "aparicionMa": 60.0,
+      "extincionMa": 58.0,
+      "regionOrigen": "Norte de Sudamérica (Formación Cerrejón, Colombia)",
+      "habitat": "Selvas tropicales húmedas y sistemas fluviales cálidos",
+      "longitudMetros": 13.0,
+      "alturaMetros": 0.9,
+      "pesoKg": 1135.0,
+      "cubiertaCorporal": "Escamas lisas superpuestas adaptadas a la vida semiacuática",
+      "descripcionFisica": "La serpiente más grande y pesada jamás descubierta; su cuerpo podía alcanzar un metro de diámetro en su sección media, dominando los ríos tropicales tras la extinción de los dinosaurios.",
+      "notasComportamiento": "Depredador semiacuático que emboscaba cocodrilos primitivos, tortugas gigantes y peces pulmonados.",
+      "tipoSilueta": "SERPIENTE",
+      "imagenPortada": "",
+      "galeria": [],
+      "ubicaciones": [
+        {
+          "etiqueta": "Formación Cerrejón (Colombia)",
+          "latitud": 11.09,
+          "longitud": -72.62,
+          "esFosil": true
+        }
+      ]
+    },
+    {
+      "nombreComun": "Megalodón",
+      "nombreCientifico": "Otodus megalodon",
+      "reino": "Animalia",
+      "filo": "Chordata",
+      "clase": "Chondrichthyes",
+      "orden": "Lamniformes",
+      "familia": "Otodontidae",
+      "dieta": "CARNIVORO",
+      "esExtinto": true,
+      "estadoConservacion": "PREHISTORICO",
+      "eraId": 11,
+      "aparicionMa": 23.0,
+      "extincionMa": 3.6,
+      "regionOrigen": "Océanos cosmopolitas de latitudes templadas y tropicales",
+      "habitat": "Aguas costeras cálidas y océanos pelágicos",
+      "longitudMetros": 16.0,
+      "alturaMetros": 4.2,
+      "pesoKg": 45000.0,
+      "cubiertaCorporal": "Dentículos dérmicos hidrodinámicos sobre esqueleto cartilaginoso",
+      "descripcionFisica": "Tiburón megadentado colosal con mandíbulas armadas de dientes triangulares aserrados de hasta 18 cm de altura y musculatura capaz de mantener endotermia regional.",
+      "notasComportamiento": "Se especializaba en cazar cetáceos misticetos, pinnípedos y grandes tortugas marinas.",
+      "tipoSilueta": "TIBURON",
+      "imagenPortada": "",
+      "galeria": [],
+      "ubicaciones": [
+        {
+          "etiqueta": "Calvert Cliffs / Maryland (EE. UU.)",
+          "latitud": 38.45,
+          "longitud": -76.55,
+          "esFosil": true
+        },
+        {
+          "etiqueta": "Sharktooth Hill / California (EE. UU.)",
+          "latitud": 35.46,
+          "longitud": -118.9,
+          "esFosil": true
+        },
+        {
+          "etiqueta": "Formación Pisco (Perú)",
+          "latitud": -14.5,
+          "longitud": -75.5,
+          "esFosil": true
+        },
+        {
+          "etiqueta": "Formación Gatún (Panamá)",
+          "latitud": 8.6,
+          "longitud": -80.1,
+          "esFosil": true
+        }
+      ]
+    },
+    {
+      "nombreComun": "Mamut lanudo",
+      "nombreCientifico": "Mammuthus primigenius",
+      "reino": "Animalia",
+      "filo": "Chordata",
+      "clase": "Mammalia",
+      "orden": "Proboscidea",
+      "familia": "Elephantidae",
+      "dieta": "HERBIVORO",
+      "esExtinto": true,
+      "estadoConservacion": "PREHISTORICO",
+      "eraId": 12,
+      "aparicionMa": 0.4,
+      "extincionMa": 0.004,
+      "regionOrigen": "Estepa del mamut (Eurasia septentrional y Norteamérica)",
+      "habitat": "Tundra-estepa fría y praderas periglaciares",
+      "longitudMetros": 5.5,
+      "alturaMetros": 3.2,
+      "pesoKg": 6000.0,
+      "cubiertaCorporal": "Doble capa de pelaje lanoso de hasta 90 cm y gruesa grasa subcutánea",
+      "descripcionFisica": "Proboscídeo adaptado al frío extremo con orejas pequeñas, joroba dorsal de reserva grasa y largos colmillos curvos empleados para apartar la nieve.",
+      "notasComportamiento": "Vivía en manadas matriarcales migratorias que consumían hasta 180 kg diarios de gramíneas y juncias.",
+      "tipoSilueta": "PROBOSCIDEO",
+      "imagenPortada": "",
+      "galeria": [],
+      "ubicaciones": [
+        {
+          "etiqueta": "Yakutia / Siberia (Rusia)",
+          "latitud": 68.5,
+          "longitud": 134.0,
+          "esFosil": true
+        },
+        {
+          "etiqueta": "Yukón / Beringia (Canadá)",
+          "latitud": 64.05,
+          "longitud": -139.43,
+          "esFosil": true
+        },
+        {
+          "etiqueta": "Europa central (Alemania)",
+          "latitud": 51.35,
+          "longitud": 11.0,
+          "esFosil": true
+        }
+      ]
+    },
+    {
+      "nombreComun": "Proailurus (Félido basal)",
+      "nombreCientifico": "Proailurus lemanensis",
+      "reino": "Animalia",
+      "filo": "Chordata",
+      "clase": "Mammalia",
+      "orden": "Carnivora",
+      "familia": "Felidae",
+      "dieta": "CARNIVORO",
+      "esExtinto": true,
+      "estadoConservacion": "PREHISTORICO",
+      "eraId": 11,
+      "aparicionMa": 23.0,
+      "extincionMa": 20.0,
+      "regionOrigen": "Europa occidental (Francia y España)",
+      "habitat": "Bosques templados y subtropicales arborícolas",
+      "longitudMetros": 1.1,
+      "alturaMetros": 0.35,
+      "pesoKg": 9.0,
+      "cubiertaCorporal": "Pelaje denso con cola larga para equilibrio en las ramas",
+      "descripcionFisica": "El miembro basal más antiguo reconocido de la familia Felidae; de tamaño similar a un ocelote, con garras parcialmente retráctiles, cuerpo alargado y dentición carnicera especializada.",
+      "notasComportamiento": "Cazador ágil y arborícola del que divergieron todas las ramas posteriores de los félidos.",
+      "tipoSilueta": "FELIDO",
+      "imagenPortada": "",
+      "galeria": [],
+      "ubicaciones": [
+        {
+          "etiqueta": "Saint-Gérand-le-Puy (Francia)",
+          "latitud": 46.26,
+          "longitud": 3.52,
+          "esFosil": true
+        },
+        {
+          "etiqueta": "España (Cuenca del Ebro)",
+          "latitud": 41.65,
+          "longitud": -0.89,
+          "esFosil": true
+        }
+      ]
+    },
+    {
+      "nombreComun": "Tigre dientes de sable",
+      "nombreCientifico": "Smilodon fatalis",
+      "reino": "Animalia",
+      "filo": "Chordata",
+      "clase": "Mammalia",
+      "orden": "Carnivora",
+      "familia": "Felidae",
+      "dieta": "CARNIVORO",
+      "esExtinto": true,
+      "estadoConservacion": "PREHISTORICO",
+      "eraId": 12,
+      "aparicionMa": 1.6,
+      "extincionMa": 0.01,
+      "regionOrigen": "América del Norte y oeste de América del Sur",
+      "habitat": "Sabanas pleistocenas, matorrales y bosques abiertos",
+      "longitudMetros": 2.2,
+      "alturaMetros": 1.1,
+      "pesoKg": 260.0,
+      "cubiertaCorporal": "Pelaje corto y denso sobre musculatura extremadamente robusta",
+      "descripcionFisica": "Félido macairodontino de complexión muy pesada, extremidades anteriores sumamente musculosas, cola corta y caninos superiores en forma de sable de hasta 18 cm.",
+      "notasComportamiento": "Inmovilizaba megafauna como bisontes y caballos antes de asestar una mordida precisa en el cuello.",
+      "tipoSilueta": "FELIDO_SABLE",
+      "imagenPortada": "",
+      "galeria": [],
+      "ubicaciones": [
+        {
+          "etiqueta": "Rancho La Brea / California (EE. UU.)",
+          "latitud": 34.06,
+          "longitud": -118.36,
+          "esFosil": true
+        },
+        {
+          "etiqueta": "Talara (Perú)",
+          "latitud": -4.8,
+          "longitud": -80.3,
+          "esFosil": true
+        }
+      ]
+    },
+    {
+      "nombreComun": "León cavernario",
+      "nombreCientifico": "Panthera spelaea",
+      "reino": "Animalia",
+      "filo": "Chordata",
+      "clase": "Mammalia",
+      "orden": "Carnivora",
+      "familia": "Felidae",
+      "dieta": "CARNIVORO",
+      "esExtinto": true,
+      "estadoConservacion": "PREHISTORICO",
+      "eraId": 12,
+      "aparicionMa": 0.6,
+      "extincionMa": 0.013,
+      "regionOrigen": "Eurasia y Beringia (desde Europa hasta Alaska)",
+      "habitat": "Estepas frías y bosques boreales abiertos",
+      "longitudMetros": 2.5,
+      "alturaMetros": 1.25,
+      "pesoKg": 320.0,
+      "cubiertaCorporal": "Pelaje grueso beige-grisáceo adaptado al frío glaciar",
+      "descripcionFisica": "Uno de los mayores félidos que han existido, representado en el arte rupestre paleolítico; los machos carecían de una melena voluminosa como la del león africano.",
+      "notasComportamiento": "Cazaba renos, caballos salvajes y jóvenes bisontes esteparios en grupos coordinados.",
+      "tipoSilueta": "FELIDO",
+      "imagenPortada": "",
+      "galeria": [],
+      "ubicaciones": [
+        {
+          "etiqueta": "Cueva de Chauvet / Ardèche (Francia)",
+          "latitud": 44.38,
+          "longitud": 4.42,
+          "esFosil": true
+        },
+        {
+          "etiqueta": "Siberia oriental (Rusia)",
+          "latitud": 63.5,
+          "longitud": 129.0,
+          "esFosil": true
+        },
+        {
+          "etiqueta": "Alaska / Beringia (EE. UU.)",
+          "latitud": 65.0,
+          "longitud": -148.0,
+          "esFosil": true
+        }
+      ]
+    },
+    {
+      "nombreComun": "Jaguar",
+      "nombreCientifico": "Panthera onca",
+      "reino": "Animalia",
+      "filo": "Chordata",
+      "clase": "Mammalia",
+      "orden": "Carnivora",
+      "familia": "Felidae",
+      "dieta": "CARNIVORO",
+      "esExtinto": false,
+      "estadoConservacion": "NT",
+      "eraId": 13,
+      "aparicionMa": 1.5,
+      "extincionMa": null,
+      "regionOrigen": "América (desde el norte de México hasta el norte de Argentina)",
+      "habitat": "Selvas tropicales húmedas, humedales, manglares y bosques ribereños",
+      "longitudMetros": 1.85,
+      "alturaMetros": 0.75,
+      "pesoKg": 96.0,
+      "cubiertaCorporal": "Pelaje corto amarillo leonado con rosetas negras con puntos internos",
+      "descripcionFisica": "El mayor félido de América y el tercero del mundo; complexión robusta, cabeza ancha y la mordida más potente en proporción a su tamaño entre todos los felinos.",
+      "notasComportamiento": "Excelente nadador y depredador solitario; perfora el cráneo o caparazón de sus presas en lugar de asfixiarlas.",
+      "tipoSilueta": "FELIDO",
+      "imagenPortada": "",
+      "galeria": [],
+      "ubicaciones": [
+        {
+          "etiqueta": "Amazonia (Brasil)",
+          "latitud": -3.12,
+          "longitud": -60.02,
+          "esFosil": false
+        },
+        {
+          "etiqueta": "Pantanal (Brasil)",
+          "latitud": -17.85,
+          "longitud": -57.32,
+          "esFosil": false
+        },
+        {
+          "etiqueta": "Llanos / Orinoco (Venezuela)",
+          "latitud": 8.5,
+          "longitud": -67.0,
+          "esFosil": false
+        },
+        {
+          "etiqueta": "Península de Yucatán (México)",
+          "latitud": 20.68,
+          "longitud": -88.57,
+          "esFosil": false
+        }
+      ]
+    },
+    {
+      "nombreComun": "León",
+      "nombreCientifico": "Panthera leo",
+      "reino": "Animalia",
+      "filo": "Chordata",
+      "clase": "Mammalia",
+      "orden": "Carnivora",
+      "familia": "Felidae",
+      "dieta": "CARNIVORO",
+      "esExtinto": false,
+      "estadoConservacion": "VU",
+      "eraId": 13,
+      "aparicionMa": 1.0,
+      "extincionMa": null,
+      "regionOrigen": "África subsahariana y bosque de Gir (India)",
+      "habitat": "Sabanas abiertas, praderas y matorrales secos",
+      "longitudMetros": 2.5,
+      "alturaMetros": 1.2,
+      "pesoKg": 190.0,
+      "cubiertaCorporal": "Pelaje corto dorado; melena oscura en machos adultos",
+      "descripcionFisica": "Gran panterino con marcado dimorfismo sexual, cuerpo musculoso, cola terminada en un mechón oscuro y rugido audible a más de 8 kilómetros.",
+      "notasComportamiento": "Único félido verdaderamente social; vive en manadas familiares con caza cooperativa.",
+      "tipoSilueta": "FELIDO",
+      "imagenPortada": "",
+      "galeria": [],
+      "ubicaciones": [
+        {
+          "etiqueta": "Serengueti (Tanzania)",
+          "latitud": -2.33,
+          "longitud": 34.83,
+          "esFosil": false
+        },
+        {
+          "etiqueta": "Bosque de Gir (India)",
+          "latitud": 21.12,
+          "longitud": 70.82,
+          "esFosil": false
+        },
+        {
+          "etiqueta": "Parque Kruger (Sudáfrica)",
+          "latitud": -23.98,
+          "longitud": 31.55,
+          "esFosil": false
+        }
+      ]
+    },
+    {
+      "nombreComun": "Tigre",
+      "nombreCientifico": "Panthera tigris",
+      "reino": "Animalia",
+      "filo": "Chordata",
+      "clase": "Mammalia",
+      "orden": "Carnivora",
+      "familia": "Felidae",
+      "dieta": "CARNIVORO",
+      "esExtinto": false,
+      "estadoConservacion": "EN",
+      "eraId": 13,
+      "aparicionMa": 2.0,
+      "extincionMa": null,
+      "regionOrigen": "Asia (India, Siberia, Sudeste Asiático)",
+      "habitat": "Selvas tropicales, manglares y bosques boreales de taiga",
+      "longitudMetros": 3.1,
+      "alturaMetros": 1.1,
+      "pesoKg": 220.0,
+      "cubiertaCorporal": "Pelaje anaranjado con rayas verticales negras únicas en cada individuo",
+      "descripcionFisica": "El félido viviente más grande y pesado; posee patas traseras sumamente potentes, garras retráctiles largas y rayas que también están pigmentadas en su piel.",
+      "notasComportamiento": "Cazador solitario de emboscada que siente gran afinidad por el agua y nada largas distancias.",
+      "tipoSilueta": "FELIDO",
+      "imagenPortada": "",
+      "galeria": [],
+      "ubicaciones": [
+        {
+          "etiqueta": "Sundarbans (India / Bangladés)",
+          "latitud": 21.95,
+          "longitud": 89.18,
+          "esFosil": false
+        },
+        {
+          "etiqueta": "Sumatra (Indonesia)",
+          "latitud": 0.59,
+          "longitud": 101.45,
+          "esFosil": false
+        },
+        {
+          "etiqueta": "Cuenca del Amur (Rusia)",
+          "latitud": 45.5,
+          "longitud": 136.5,
+          "esFosil": false
+        }
+      ]
+    },
+    {
+      "nombreComun": "Leopardo",
+      "nombreCientifico": "Panthera pardus",
+      "reino": "Animalia",
+      "filo": "Chordata",
+      "clase": "Mammalia",
+      "orden": "Carnivora",
+      "familia": "Felidae",
+      "dieta": "CARNIVORO",
+      "esExtinto": false,
+      "estadoConservacion": "VU",
+      "eraId": 13,
+      "aparicionMa": 0.8,
+      "extincionMa": null,
+      "regionOrigen": "África y Asia meridional",
+      "habitat": "Sabanas, selvas tropicales, montañas y zonas semiáridas",
+      "longitudMetros": 1.6,
+      "alturaMetros": 0.7,
+      "pesoKg": 65.0,
+      "cubiertaCorporal": "Pelaje dorado con rosetas compactas sin punto central",
+      "descripcionFisica": "Félido ágil y versátil con cola larga para equilibrarse al trepar y gran fuerza cervical capaz de subir presas más pesadas que él mismo a las copas de los árboles.",
+      "notasComportamiento": "El más adaptable de los grandes félidos; hábitos nocturnos y extremadamente sigiloso.",
+      "tipoSilueta": "FELIDO",
+      "imagenPortada": "",
+      "galeria": [],
+      "ubicaciones": [
+        {
+          "etiqueta": "Sabana oriental (Kenia)",
+          "latitud": -1.29,
+          "longitud": 36.82,
+          "esFosil": false
+        },
+        {
+          "etiqueta": "India central",
+          "latitud": 22.3,
+          "longitud": 78.96,
+          "esFosil": false
+        },
+        {
+          "etiqueta": "África austral (Botsuana)",
+          "latitud": -19.5,
+          "longitud": 23.0,
+          "esFosil": false
+        }
+      ]
+    },
+    {
+      "nombreComun": "Leopardo de las nieves",
+      "nombreCientifico": "Panthera uncia",
+      "reino": "Animalia",
+      "filo": "Chordata",
+      "clase": "Mammalia",
+      "orden": "Carnivora",
+      "familia": "Felidae",
+      "dieta": "CARNIVORO",
+      "esExtinto": false,
+      "estadoConservacion": "VU",
+      "eraId": 13,
+      "aparicionMa": 1.2,
+      "extincionMa": null,
+      "regionOrigen": "Cordilleras de Asia Central (Himalaya, Altái y Pamir)",
+      "habitat": "Laderas rocosas alpinas entre 3.000 y 5.500 metros de altitud",
+      "longitudMetros": 1.3,
+      "alturaMetros": 0.6,
+      "pesoKg": 45.0,
+      "cubiertaCorporal": "Pelaje muy espeso gris ahumado con rosetas oscuras y cola peluda",
+      "descripcionFisica": "Panterino de alta montaña con cavidad nasal ancha para calentar el aire gélido, patas anchas como raquetas de nieve y una cola casi tan larga como su cuerpo.",
+      "notasComportamiento": "Capaz de dar saltos de hasta 15 metros entre riscos escarpados persiguiendo íbices y barales.",
+      "tipoSilueta": "FELIDO",
+      "imagenPortada": "",
+      "galeria": [],
+      "ubicaciones": [
+        {
+          "etiqueta": "Meseta tibetana / Himalaya",
+          "latitud": 32.5,
+          "longitud": 88.0,
+          "esFosil": false
+        },
+        {
+          "etiqueta": "Montes Altái (Asia central)",
+          "latitud": 49.5,
+          "longitud": 87.5,
+          "esFosil": false
+        },
+        {
+          "etiqueta": "Pamir (Tayikistán)",
+          "latitud": 38.5,
+          "longitud": 72.8,
+          "esFosil": false
+        }
+      ]
+    },
+    {
+      "nombreComun": "Guepardo",
+      "nombreCientifico": "Acinonyx jubatus",
+      "reino": "Animalia",
+      "filo": "Chordata",
+      "clase": "Mammalia",
+      "orden": "Carnivora",
+      "familia": "Felidae",
+      "dieta": "CARNIVORO",
+      "esExtinto": false,
+      "estadoConservacion": "VU",
+      "eraId": 13,
+      "aparicionMa": 1.5,
+      "extincionMa": null,
+      "regionOrigen": "África subsahariana y población relicta en Irán",
+      "habitat": "Sabanas abiertas y llanuras herbáceas",
+      "longitudMetros": 1.4,
+      "alturaMetros": 0.85,
+      "pesoKg": 54.0,
+      "cubiertaCorporal": "Pelaje leonado con motas negras sólidas y líneas lagrimales oscuras",
+      "descripcionFisica": "El mamífero terrestre más veloz (hasta 110 km/h); tiene columna vertebral hiperflexible, corazón y pulmones agrandados y garras semirretráctiles que actúan como tacos de tracción.",
+      "notasComportamiento": "Caza de día mediante persecuciones explosivas a alta velocidad en campo abierto.",
+      "tipoSilueta": "FELIDO",
+      "imagenPortada": "",
+      "galeria": [],
+      "ubicaciones": [
+        {
+          "etiqueta": "Namibia / Kalahari",
+          "latitud": -22.5,
+          "longitud": 17.5,
+          "esFosil": false
+        },
+        {
+          "etiqueta": "Kenia / Tanzania",
+          "latitud": -2.5,
+          "longitud": 36.5,
+          "esFosil": false
+        },
+        {
+          "etiqueta": "Irán central",
+          "latitud": 32.0,
+          "longitud": 55.0,
+          "esFosil": false
+        }
+      ]
+    },
+    {
+      "nombreComun": "Puma",
+      "nombreCientifico": "Puma concolor",
+      "reino": "Animalia",
+      "filo": "Chordata",
+      "clase": "Mammalia",
+      "orden": "Carnivora",
+      "familia": "Felidae",
+      "dieta": "CARNIVORO",
+      "esExtinto": false,
+      "estadoConservacion": "LC",
+      "eraId": 13,
+      "aparicionMa": 0.3,
+      "extincionMa": null,
+      "regionOrigen": "América (desde Yukón en Canadá hasta la Patagonia)",
+      "habitat": "Montañas, bosques templados, selvas, desiertos y humedales",
+      "longitudMetros": 1.8,
+      "alturaMetros": 0.75,
+      "pesoKg": 68.0,
+      "cubiertaCorporal": "Pelaje uniforme pardo rojizo o grisáceo sin manchas en adultos",
+      "descripcionFisica": "El mayor representante de la subfamilia Felinae; posee las patas traseras más largas en proporción de todos los félidos, lo que le otorga una extraordinaria capacidad de salto.",
+      "notasComportamiento": "Posee la distribución latitudinal más amplia de cualquier mamífero terrestre americano.",
+      "tipoSilueta": "FELIDO",
+      "imagenPortada": "",
+      "galeria": [],
+      "ubicaciones": [
+        {
+          "etiqueta": "Yukón / Rocosas (Canadá)",
+          "latitud": 58.0,
+          "longitud": -124.0,
+          "esFosil": false
+        },
+        {
+          "etiqueta": "Montañas Rocosas (EE. UU.)",
+          "latitud": 40.34,
+          "longitud": -105.68,
+          "esFosil": false
+        },
+        {
+          "etiqueta": "Norte de Sudamérica (Venezuela)",
+          "latitud": 9.5,
+          "longitud": -67.5,
+          "esFosil": false
+        },
+        {
+          "etiqueta": "Patagonia (Chile / Argentina)",
+          "latitud": -46.5,
+          "longitud": -72.0,
+          "esFosil": false
+        }
+      ]
+    },
+    {
+      "nombreComun": "Lince ibérico",
+      "nombreCientifico": "Lynx pardinus",
+      "reino": "Animalia",
+      "filo": "Chordata",
+      "clase": "Mammalia",
+      "orden": "Carnivora",
+      "familia": "Felidae",
+      "dieta": "CARNIVORO",
+      "esExtinto": false,
+      "estadoConservacion": "VU",
+      "eraId": 13,
+      "aparicionMa": 1.0,
+      "extincionMa": null,
+      "regionOrigen": "Península ibérica (España y Portugal)",
+      "habitat": "Bosque y matorral mediterráneo",
+      "longitudMetros": 0.95,
+      "alturaMetros": 0.55,
+      "pesoKg": 13.0,
+      "cubiertaCorporal": "Pelaje moteado pardo-grisáceo con patillas largas y pinceles en las orejas",
+      "descripcionFisica": "Félido de tamaño mediano caracterizado por su cola corta con punta negra, orejas triangulares coronadas por mechones de pelo negro y largas patillas faciales.",
+      "notasComportamiento": "Especialista trófico cuya dieta depende mayoritariamente del conejo europeo.",
+      "tipoSilueta": "FELIDO",
+      "imagenPortada": "",
+      "galeria": [],
+      "ubicaciones": [
+        {
+          "etiqueta": "Doñana (España)",
+          "latitud": 37.0,
+          "longitud": -6.45,
+          "esFosil": false
+        },
+        {
+          "etiqueta": "Sierra Morena (España)",
+          "latitud": 38.3,
+          "longitud": -4.0,
+          "esFosil": false
+        }
+      ]
+    },
+    {
+      "nombreComun": "Gato montés",
+      "nombreCientifico": "Felis silvestris",
+      "reino": "Animalia",
+      "filo": "Chordata",
+      "clase": "Mammalia",
+      "orden": "Carnivora",
+      "familia": "Felidae",
+      "dieta": "CARNIVORO",
+      "esExtinto": false,
+      "estadoConservacion": "LC",
+      "eraId": 13,
+      "aparicionMa": 0.5,
+      "extincionMa": null,
+      "regionOrigen": "Europa, Cáucaso y Anatolia",
+      "habitat": "Bosques caducifolios y mixtos con claros herbáceos",
+      "longitudMetros": 0.65,
+      "alturaMetros": 0.35,
+      "pesoKg": 5.5,
+      "cubiertaCorporal": "Pelaje espeso atigrado pardo-grisáceo con cola gruesa anillada",
+      "descripcionFisica": "Pequeño félido silvestre más robusto que el gato doméstico, con cráneo más ancho, franjas dorsales oscuras bien definidas y cola tupida de punta roma negra.",
+      "notasComportamiento": "Cazador crepuscular y nocturno de pequeños roedores y aves forestales.",
+      "tipoSilueta": "FELIDO",
+      "imagenPortada": "",
+      "galeria": [],
+      "ubicaciones": [
+        {
+          "etiqueta": "Escocia / Europa occidental",
+          "latitud": 57.1,
+          "longitud": -4.2,
+          "esFosil": false
+        },
+        {
+          "etiqueta": "Europa central (Alemania)",
+          "latitud": 50.8,
+          "longitud": 9.8,
+          "esFosil": false
+        },
+        {
+          "etiqueta": "Cáucaso / Anatolia (Turquía)",
+          "latitud": 40.5,
+          "longitud": 41.0,
+          "esFosil": false
+        }
+      ]
+    },
+    {
+      "nombreComun": "Brachiosaurus",
+      "nombreCientifico": "Brachiosaurus altithorax",
+      "reino": "Animalia",
+      "filo": "Chordata",
+      "clase": "Reptilia",
+      "orden": "Saurischia",
+      "familia": "Brachiosauridae",
+      "dieta": "HERBIVORO",
+      "esExtinto": true,
+      "estadoConservacion": "PREHISTORICO",
+      "eraId": 8,
+      "aparicionMa": 154.0,
+      "extincionMa": 150.0,
+      "regionOrigen": "Formación Morrison (Oeste de Norteamérica)",
+      "habitat": "Llanuras aluviales jurásicas con bosques de coníferas y helechos",
+      "longitudMetros": 25.0,
+      "alturaMetros": 13.0,
+      "pesoKg": 56000.0,
+      "cubiertaCorporal": "Piel gruesa con escamas poligonales sin plumas",
+      "descripcionFisica": "Saurópodo colosal de extremidades delanteras más largas que las traseras, dorso inclinado, cuello larguísimo elevado hacia las copas y cresta nasal abovedada.",
+      "notasComportamiento": "Ramoneaba en los estratos más altos de araucarias y coníferas a más de 9 metros de altura, desplazándose en manadas para sostener su enorme gasto energético.",
+      "tipoSilueta": "SAUROPODO",
+      "imagenPortada": "",
+      "galeria": [],
+      "ubicaciones": [
+        {
+          "etiqueta": "Formación Morrison / Colorado (EE. UU.)",
+          "latitud": 39.06,
+          "longitud": -108.55,
+          "esFosil": true
+        },
+        {
+          "etiqueta": "Wyoming (EE. UU.)",
+          "latitud": 41.8,
+          "longitud": -106.2,
+          "esFosil": true
+        }
+      ]
+    },
+    {
+      "nombreComun": "Spinosaurus",
+      "nombreCientifico": "Spinosaurus aegyptiacus",
+      "reino": "Animalia",
+      "filo": "Chordata",
+      "clase": "Reptilia",
+      "orden": "Saurischia",
+      "familia": "Spinosauridae",
+      "dieta": "PISCIVORO",
+      "esExtinto": true,
+      "estadoConservacion": "PREHISTORICO",
+      "eraId": 9,
+      "aparicionMa": 99.0,
+      "extincionMa": 93.5,
+      "regionOrigen": "Norte de África (Egipto y Marruecos)",
+      "habitat": "Grandes sistemas fluviales, deltas y manglares cretácicos",
+      "longitudMetros": 15.0,
+      "alturaMetros": 4.8,
+      "pesoKg": 7500.0,
+      "cubiertaCorporal": "Piel escamosa con vela dorsal sostenida por espinas neurales",
+      "descripcionFisica": "El terópodo más largo conocido; combinaba un hocico estrecho tipo gavial con dientes cónicos, una imponente vela dorsal de casi 2 metros y una cola alta en forma de remo.",
+      "notasComportamiento": "Depredador semiacuático especializado en capturar peces pulmonados gigantes y celacantos en ríos caudalosos del norte de África.",
+      "tipoSilueta": "TEROPODO",
+      "imagenPortada": "",
+      "galeria": [],
+      "ubicaciones": [
+        {
+          "etiqueta": "Oasis de Bahariya (Egipto)",
+          "latitud": 28.35,
+          "longitud": 28.86,
+          "esFosil": true
+        },
+        {
+          "etiqueta": "Cuenca de Kem Kem (Marruecos)",
+          "latitud": 30.8,
+          "longitud": -4.4,
+          "esFosil": true
+        }
+      ]
+    },
+    {
+      "nombreComun": "Mosasaurus",
+      "nombreCientifico": "Mosasaurus hoffmannii",
+      "reino": "Animalia",
+      "filo": "Chordata",
+      "clase": "Reptilia",
+      "orden": "Squamata",
+      "familia": "Mosasauridae",
+      "dieta": "CARNIVORO",
+      "esExtinto": true,
+      "estadoConservacion": "PREHISTORICO",
+      "eraId": 9,
+      "aparicionMa": 72.0,
+      "extincionMa": 66.0,
+      "regionOrigen": "Mares épicos de Europa, Norteamérica y Atlántico",
+      "habitat": "Océanos abiertos y mares epicontinentales cálidos",
+      "longitudMetros": 17.0,
+      "alturaMetros": 2.8,
+      "pesoKg": 14000.0,
+      "cubiertaCorporal": "Escamas lisas hidrodinámicas similares a las de los varanos",
+      "descripcionFisica": "Lagarto marino gigante emparentado con varanos y serpientes; poseía cráneo robusto de doble bisagra mandibular, cuatro aletas direccionales y una potente aleta caudal bilobulada.",
+      "notasComportamiento": "Superdepredador marino de aguas superficiales que emboscaba tortugas gigantes, amonites, tiburones y otros reptiles marinos.",
+      "tipoSilueta": "REPTIL_MARINO",
+      "imagenPortada": "",
+      "galeria": [],
+      "ubicaciones": [
+        {
+          "etiqueta": "Maastricht (Países Bajos)",
+          "latitud": 50.85,
+          "longitud": 5.69,
+          "esFosil": true
+        },
+        {
+          "etiqueta": "Nueva Jersey (EE. UU.)",
+          "latitud": 40.25,
+          "longitud": -74.2,
+          "esFosil": true
+        },
+        {
+          "etiqueta": "Cuenca de Ouled Abdoun (Marruecos)",
+          "latitud": 32.88,
+          "longitud": -6.9,
+          "esFosil": true
+        }
+      ]
+    },
+    {
+      "nombreComun": "Quetzalcoatlus",
+      "nombreCientifico": "Quetzalcoatlus northropi",
+      "reino": "Animalia",
+      "filo": "Chordata",
+      "clase": "Reptilia",
+      "orden": "Pterosauria",
+      "familia": "Azhdarchidae",
+      "dieta": "CARNIVORO",
+      "esExtinto": true,
+      "estadoConservacion": "PREHISTORICO",
+      "eraId": 9,
+      "aparicionMa": 68.0,
+      "extincionMa": 66.0,
+      "regionOrigen": "Formación Javelina (Texas, Norteamérica)",
+      "habitat": "Llanuras semiáridas interiores y humedales estacionales",
+      "longitudMetros": 10.5,
+      "alturaMetros": 5.2,
+      "pesoKg": 250.0,
+      "cubiertaCorporal": "Membrana alar coriácea y picnofibras aislantes en torso y cuello",
+      "descripcionFisica": "Uno de los animales voladores más grandes de la historia, con envergadura comparable a una avioneta, cuello rígido larguísimo y pico desdentado en forma de lanza.",
+      "notasComportamiento": "Cazaba caminando en tierra como una garza gigante, atrapando vertebrados pequeños, y planeaba grandes distancias aprovechando corrientes térmicas.",
+      "tipoSilueta": "PTEROSAURIO",
+      "imagenPortada": "",
+      "galeria": [],
+      "ubicaciones": [
+        {
+          "etiqueta": "Parque Nacional Big Bend / Texas (EE. UU.)",
+          "latitud": 29.25,
+          "longitud": -103.25,
+          "esFosil": true
+        }
+      ]
+    },
+    {
+      "nombreComun": "Ballena azul",
+      "nombreCientifico": "Balaenoptera musculus",
+      "reino": "Animalia",
+      "filo": "Chordata",
+      "clase": "Mammalia",
+      "orden": "Artiodactyla",
+      "familia": "Balaenopteridae",
+      "dieta": "FILTRADOR",
+      "esExtinto": false,
+      "estadoConservacion": "EN",
+      "eraId": 13,
+      "aparicionMa": 1.5,
+      "extincionMa": null,
+      "regionOrigen": "Todos los océanos del planeta (cosmopolita)",
+      "habitat": "Océanos pelágicos profundos y zonas de afloramiento polar",
+      "longitudMetros": 29.0,
+      "alturaMetros": 4.5,
+      "pesoKg": 150000.0,
+      "cubiertaCorporal": "Piel lisa gris azulada con moteado claro y gruesa capa de grasa",
+      "descripcionFisica": "El animal más grande y pesado que jamás ha existido en la Tierra; cuerpo fusiforme extremadamente largo, pliegues gulares expansibles, barbas filtradoras y pequeña aleta dorsal posterior.",
+      "notasComportamiento": "Realiza migraciones oceánicas de miles de kilómetros, emite vocalizaciones de baja frecuencia audibles a cientos de kilómetros y consume hasta 4 toneladas de kril al día.",
+      "tipoSilueta": "CETACEO",
+      "imagenPortada": "",
+      "galeria": [],
+      "ubicaciones": [
+        {
+          "etiqueta": "Océano Antártico (Mar de Ross)",
+          "latitud": -65.0,
+          "longitud": -170.0,
+          "esFosil": false
+        },
+        {
+          "etiqueta": "Pacífico Oriental (California, EE. UU.)",
+          "latitud": 34.4,
+          "longitud": -120.5,
+          "esFosil": false
+        },
+        {
+          "etiqueta": "Atlántico Norte (Islandia)",
+          "latitud": 65.5,
+          "longitud": -18.0,
+          "esFosil": false
+        }
+      ]
+    },
+    {
+      "nombreComun": "Orca",
+      "nombreCientifico": "Orcinus orca",
+      "reino": "Animalia",
+      "filo": "Chordata",
+      "clase": "Mammalia",
+      "orden": "Artiodactyla",
+      "familia": "Delphinidae",
+      "dieta": "CARNIVORO",
+      "esExtinto": false,
+      "estadoConservacion": "LC",
+      "eraId": 13,
+      "aparicionMa": 5.0,
+      "extincionMa": null,
+      "regionOrigen": "Océanos polares, templados y tropicales",
+      "habitat": "Aguas costeras frías, fiordos y océanos abiertos",
+      "longitudMetros": 8.5,
+      "alturaMetros": 2.4,
+      "pesoKg": 5500.0,
+      "cubiertaCorporal": "Piel lisa con patrón contrastado negro azabache y blanco",
+      "descripcionFisica": "El miembro más grande de la familia de los delfines; inconfundible por su altísima aleta dorsal triangular (hasta 1,8 m en machos), aletas pectorales en paleta y mandíbulas poderosas.",
+      "notasComportamiento": "Vive en clanes matriarcales altamente sociales con dialectos acústicos propios y estrategias cooperativas de caza que transmiten culturalmente.",
+      "tipoSilueta": "CETACEO",
+      "imagenPortada": "",
+      "galeria": [],
+      "ubicaciones": [
+        {
+          "etiqueta": "Fiordos de Noruega (Ártico)",
+          "latitud": 69.65,
+          "longitud": 18.95,
+          "esFosil": false
+        },
+        {
+          "etiqueta": "Pacífico Noroeste (Canadá / EE. UU.)",
+          "latitud": 48.5,
+          "longitud": -123.15,
+          "esFosil": false
+        },
+        {
+          "etiqueta": "Península Valdés (Argentina)",
+          "latitud": -42.5,
+          "longitud": -64.0,
+          "esFosil": false
+        }
+      ]
+    },
+    {
+      "nombreComun": "Águila harpía",
+      "nombreCientifico": "Harpia harpyja",
+      "reino": "Animalia",
+      "filo": "Chordata",
+      "clase": "Aves",
+      "orden": "Accipitriformes",
+      "familia": "Accipitridae",
+      "dieta": "CARNIVORO",
+      "esExtinto": false,
+      "estadoConservacion": "VU",
+      "eraId": 13,
+      "aparicionMa": 2.0,
+      "extincionMa": null,
+      "regionOrigen": "Selvas neotropicales (desde México hasta Brasil y Venezuela)",
+      "habitat": "Dosel de selvas tropicales primarias húmedas",
+      "longitudMetros": 1.05,
+      "alturaMetros": 0.95,
+      "pesoKg": 8.5,
+      "cubiertaCorporal": "Plumaje denso gris pizarra, vientre blanco y doble cresta eréctil",
+      "descripcionFisica": "Una de las águilas más poderosas del mundo; posee alas anchas para maniobrar entre árboles, disco facial acústico y garras traseras tan largas como las de un oso pardo.",
+      "notasComportamiento": "Depredador tope del dosel amazónico que caza perezosos, monos y coatíes en silencio absoluto, ejerciendo una presión de agarre superior a 50 kg/cm².",
+      "tipoSilueta": "AVE",
+      "imagenPortada": "",
+      "galeria": [],
+      "ubicaciones": [
+        {
+          "etiqueta": "Canaima / Amazonas (Venezuela)",
+          "latitud": 5.6,
+          "longitud": -62.5,
+          "esFosil": false
+        },
+        {
+          "etiqueta": "Tapón del Darién (Panamá)",
+          "latitud": 8.05,
+          "longitud": -77.7,
+          "esFosil": false
+        },
+        {
+          "etiqueta": "Selva Amazónica (Brasil)",
+          "latitud": -3.4,
+          "longitud": -62.2,
+          "esFosil": false
+        }
+      ]
+    },
+    {
+      "nombreComun": "Cóndor andino",
+      "nombreCientifico": "Vultur gryphus",
+      "reino": "Animalia",
+      "filo": "Chordata",
+      "clase": "Aves",
+      "orden": "Cathartiformes",
+      "familia": "Cathartidae",
+      "dieta": "CARRONERO",
+      "esExtinto": false,
+      "estadoConservacion": "VU",
+      "eraId": 13,
+      "aparicionMa": 2.5,
+      "extincionMa": null,
+      "regionOrigen": "Cordillera de los Andes (de Venezuela a la Patagonia)",
+      "habitat": "Altas cumbres andinas, páramos, cañones y costas patagónicas",
+      "longitudMetros": 1.25,
+      "alturaMetros": 1.15,
+      "pesoKg": 12.5,
+      "cubiertaCorporal": "Plumaje negro lustroso, collarín blanco algodonoso y cabeza desnuda",
+      "descripcionFisica": "Una de las aves voladoras de mayor envergadura del planeta (hasta 3,3 metros), con plumas primarias separadas como dedos, cresta carnosa en los machos y pico ganchudo.",
+      "notasComportamiento": "Planea durante horas casi sin aletear aprovechando corrientes térmicas de montaña; cumple un papel ecológico vital limpiando carroña en ecosistemas andinos.",
+      "tipoSilueta": "AVE",
+      "imagenPortada": "",
+      "galeria": [],
+      "ubicaciones": [
+        {
+          "etiqueta": "Sierra Nevada de Mérida (Venezuela)",
+          "latitud": 8.55,
+          "longitud": -71.05,
+          "esFosil": false
+        },
+        {
+          "etiqueta": "Cañón del Colca (Perú)",
+          "latitud": -15.61,
+          "longitud": -71.9,
+          "esFosil": false
+        },
+        {
+          "etiqueta": "Patagonia andina (Chile / Argentina)",
+          "latitud": -49.3,
+          "longitud": -72.9,
+          "esFosil": false
+        }
+      ]
+    },
+    {
+      "nombreComun": "Cocodrilo de agua salada",
+      "nombreCientifico": "Crocodylus porosus",
+      "reino": "Animalia",
+      "filo": "Chordata",
+      "clase": "Reptilia",
+      "orden": "Crocodilia",
+      "familia": "Crocodylidae",
+      "dieta": "CARNIVORO",
+      "esExtinto": false,
+      "estadoConservacion": "LC",
+      "eraId": 13,
+      "aparicionMa": 4.5,
+      "extincionMa": null,
+      "regionOrigen": "Sudeste Asiático, norte de Australia e Indo-Pacífico",
+      "habitat": "Estuarios, manglares costeros, ríos tropicales y mar abierto",
+      "longitudMetros": 6.0,
+      "alturaMetros": 0.9,
+      "pesoKg": 1000.0,
+      "cubiertaCorporal": "Piel acorazada con osteodermos dorsales y escamas queratinizadas",
+      "descripcionFisica": "El reptil vivo más grande y pesado del mundo; hocico ancho y potente con crestas óseas delante de los ojos, cola musculosa comprimida lateralmente y glándulas excretoras de sal.",
+      "notasComportamiento": "Posee la mordida medida más fuerte del reino animal actual; embosca presas desde el agua y es capaz de nadar cientos de kilómetros en mar abierto.",
+      "tipoSilueta": "COCODRILO",
+      "imagenPortada": "",
+      "galeria": [],
+      "ubicaciones": [
+        {
+          "etiqueta": "Territorio del Norte / Kakadu (Australia)",
+          "latitud": -12.7,
+          "longitud": 132.5,
+          "esFosil": false
+        },
+        {
+          "etiqueta": "Borneo (Indonesia / Malasia)",
+          "latitud": 1.5,
+          "longitud": 114.5,
+          "esFosil": false
+        },
+        {
+          "etiqueta": "Sundarbans (India / Bangladés)",
+          "latitud": 21.95,
+          "longitud": 89.18,
+          "esFosil": false
+        }
+      ]
+    },
+    {
+      "nombreComun": "Dragón de Komodo",
+      "nombreCientifico": "Varanus komodoensis",
+      "reino": "Animalia",
+      "filo": "Chordata",
+      "clase": "Reptilia",
+      "orden": "Squamata",
+      "familia": "Varanidae",
+      "dieta": "CARNIVORO",
+      "esExtinto": false,
+      "estadoConservacion": "EN",
+      "eraId": 13,
+      "aparicionMa": 3.8,
+      "extincionMa": null,
+      "regionOrigen": "Islas menores de la Sonda (Indonesia)",
+      "habitat": "Sabanas secas tropicales, bosques monzónicos y costas volcánicas",
+      "longitudMetros": 2.8,
+      "alturaMetros": 0.55,
+      "pesoKg": 75.0,
+      "cubiertaCorporal": "Escamas reforzadas con diminutas placas óseas (osteodermos)",
+      "descripcionFisica": "El lagarto más grande del mundo; cuerpo robusto y musculoso, lengua bífida amarilla de gran sensibilidad olfativa, dientes aserrados curvos y glándulas venenosas anticoagulantes.",
+      "notasComportamiento": "Detecta carroña a más de 4 kilómetros de distancia y caza ciervos o jabalíes mediante emboscadas rápidas seguidas de rastreo persistente.",
+      "tipoSilueta": "LAGARTO",
+      "imagenPortada": "",
+      "galeria": [],
+      "ubicaciones": [
+        {
+          "etiqueta": "Isla de Komodo (Indonesia)",
+          "latitud": -8.55,
+          "longitud": 119.45,
+          "esFosil": false
+        },
+        {
+          "etiqueta": "Isla de Flores (Indonesia)",
+          "latitud": -8.65,
+          "longitud": 120.7,
+          "esFosil": false
+        }
+      ]
+    },
+    {
+      "nombreComun": "Ajolote mexicano",
+      "nombreCientifico": "Ambystoma mexicanum",
+      "reino": "Animalia",
+      "filo": "Chordata",
+      "clase": "Amphibia",
+      "orden": "Urodela",
+      "familia": "Ambystomatidae",
+      "dieta": "CARNIVORO",
+      "esExtinto": false,
+      "estadoConservacion": "CR",
+      "eraId": 13,
+      "aparicionMa": 0.5,
+      "extincionMa": null,
+      "regionOrigen": "Valle de México (Sistema lacustre de Xochimilco)",
+      "habitat": "Canales lacustres fríos de agua dulce con vegetación sumergida",
+      "longitudMetros": 0.28,
+      "alturaMetros": 0.08,
+      "pesoKg": 0.2,
+      "cubiertaCorporal": "Piel lisa permeable sin escamas con tres pares de branquias externas plumosas",
+      "descripcionFisica": "Salamandra permanentemente acuática que conserva rasgos larvarios toda su vida (neotenia), con cabeza ancha, aleta dorsal continua y una extraordinaria capacidad de regeneración celular.",
+      "notasComportamiento": "Puede regenerar extremidades completas, médula espinal y tejido cardíaco sin cicatrices; se alimenta por succión rápida de pequeños crustáceos, larvas y peces.",
+      "tipoSilueta": "ANFIBIO",
+      "imagenPortada": "",
+      "galeria": [],
+      "ubicaciones": [
+        {
+          "etiqueta": "Lago de Xochimilco (México)",
+          "latitud": 19.26,
+          "longitud": -99.1,
+          "esFosil": false
+        }
+      ]
+    },
+    {
+      "nombreComun": "Lobo gris",
+      "nombreCientifico": "Canis lupus",
+      "reino": "Animalia",
+      "filo": "Chordata",
+      "clase": "Mammalia",
+      "orden": "Carnivora",
+      "familia": "Canidae",
+      "dieta": "CARNIVORO",
+      "esExtinto": false,
+      "estadoConservacion": "LC",
+      "eraId": 13,
+      "aparicionMa": 0.8,
+      "extincionMa": null,
+      "regionOrigen": "Norteamérica, Europa y Asia septentrional",
+      "habitat": "Bosques boreales, tundras, montañas y estepas templadas",
+      "longitudMetros": 1.6,
+      "alturaMetros": 0.85,
+      "pesoKg": 52.0,
+      "cubiertaCorporal": "Doble manto de pelaje denso aislante y cola tupida",
+      "descripcionFisica": "El miembro salvaje más grande de la familia Canidae; tórax estrecho adaptado a carreras de resistencia, patas largas, orejas erguidas y mandíbulas capaces de triturar huesos.",
+      "notasComportamiento": "Organizado en manadas familiares cooperativas que se comunican mediante aullidos de largo alcance y regulan ecosistemas enteros como especie clave.",
+      "tipoSilueta": "CANIDO",
+      "imagenPortada": "",
+      "galeria": [],
+      "ubicaciones": [
+        {
+          "etiqueta": "Yellowstone / Wyoming (EE. UU.)",
+          "latitud": 44.6,
+          "longitud": -110.5,
+          "esFosil": false
+        },
+        {
+          "etiqueta": "Yukón (Canadá)",
+          "latitud": 63.5,
+          "longitud": -135.0,
+          "esFosil": false
+        },
+        {
+          "etiqueta": "Montes Cárpatos (Rumania)",
+          "latitud": 45.6,
+          "longitud": 25.5,
+          "esFosil": false
+        },
+        {
+          "etiqueta": "Siberia (Rusia)",
+          "latitud": 60.0,
+          "longitud": 105.0,
+          "esFosil": false
+        }
+      ]
+    },
+    {
+      "nombreComun": "Oso pardo",
+      "nombreCientifico": "Ursus arctos",
+      "reino": "Animalia",
+      "filo": "Chordata",
+      "clase": "Mammalia",
+      "orden": "Carnivora",
+      "familia": "Ursidae",
+      "dieta": "OMNIVORO",
+      "esExtinto": false,
+      "estadoConservacion": "LC",
+      "eraId": 13,
+      "aparicionMa": 0.5,
+      "extincionMa": null,
+      "regionOrigen": "Eurasia y Norteamérica septentrional",
+      "habitat": "Bosques de coníferas, tundras alpinas, ríos salmoneros y praderas",
+      "longitudMetros": 2.4,
+      "alturaMetros": 1.35,
+      "pesoKg": 360.0,
+      "cubiertaCorporal": "Pelaje espeso pardo a dorado con joroba muscular sobre los hombros",
+      "descripcionFisica": "Gran mamífero plantígrado reconocible por su prominente joroba de músculos excavadores en los hombros, garras delanteras largas y rostro cóncavo de enorme fuerza.",
+      "notasComportamiento": "Omnívoro oportunista que combina raíces, bayas, salmones y ungulados para acumular reservas antes de entrar en letargo invernal.",
+      "tipoSilueta": "URSIDO",
+      "imagenPortada": "",
+      "galeria": [],
+      "ubicaciones": [
+        {
+          "etiqueta": "Alaska / Katmai (EE. UU.)",
+          "latitud": 58.6,
+          "longitud": -155.0,
+          "esFosil": false
+        },
+        {
+          "etiqueta": "Kamchatka (Rusia)",
+          "latitud": 56.0,
+          "longitud": 160.0,
+          "esFosil": false
+        },
+        {
+          "etiqueta": "Cordillera Cantábrica (España)",
+          "latitud": 43.05,
+          "longitud": -6.2,
+          "esFosil": false
+        }
+      ]
+    },
+    {
+      "nombreComun": "Elefante africano de sabana",
+      "nombreCientifico": "Loxodonta africana",
+      "reino": "Animalia",
+      "filo": "Chordata",
+      "clase": "Mammalia",
+      "orden": "Proboscidea",
+      "familia": "Elephantidae",
+      "dieta": "HERBIVORO",
+      "esExtinto": false,
+      "estadoConservacion": "EN",
+      "eraId": 13,
+      "aparicionMa": 1.8,
+      "extincionMa": null,
+      "regionOrigen": "África subsahariana",
+      "habitat": "Sabanas abiertas, bosques de acacias y humedales africanos",
+      "longitudMetros": 6.8,
+      "alturaMetros": 3.4,
+      "pesoKg": 6000.0,
+      "cubiertaCorporal": "Piel gruesa arrugada grisácea con escasas cerdas táctiles",
+      "descripcionFisica": "El mamífero terrestre más grande de la actualidad; enormes orejas termorreguladoras en forma del continente africano, trompa prensil con dos lóbulos y colmillos de marfil en ambos sexos.",
+      "notasComportamiento": "Ingeniero de ecosistemas con memoria excepcional y estructura social matriarcal; se comunica a kilómetros mediante infrasonidos sísmicos.",
+      "tipoSilueta": "PROBOSCIDEO",
+      "imagenPortada": "",
+      "galeria": [],
+      "ubicaciones": [
+        {
+          "etiqueta": "Delta del Okavango (Botsuana)",
+          "latitud": -19.25,
+          "longitud": 22.9,
+          "esFosil": false
+        },
+        {
+          "etiqueta": "Serengueti (Tanzania)",
+          "latitud": -2.33,
+          "longitud": 34.83,
+          "esFosil": false
+        },
+        {
+          "etiqueta": "Parque Nacional Amboseli (Kenia)",
+          "latitud": -2.65,
+          "longitud": 37.26,
+          "esFosil": false
+        }
+      ]
+    }
+  ]
+}
