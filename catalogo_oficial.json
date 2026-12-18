@@ -1,7 +1,7 @@
 {
   "version": 1,
   "actualizadoEn": "2026-12-18",
-  "baseImagenesUrl": "https://raw.githubusercontent.com/TU_USUARIO/bestiario-catalogo/main/imagenes/",
+  "baseImagenesUrl": "https://raw.githubusercontent.com/MontoyaJose/bestiario-catalogo/main/imagenes/",
   "notas": "Sube este archivo a la raíz de tu repo público en GitHub. Para añadir fotos oficiales, guarda las imágenes WebP/JPG en la carpeta imagenes/ y escribe el nombre del archivo en imagenPortada (ej. panthera_onca.webp) o en galeria, e incrementa version.",
   "especies": [
     {
