@@ -1,5 +1,5 @@
 {
-  "version": 4,
+  "version": 5,
   "baseImagenesUrl": "https://raw.githubusercontent.com/MontoyaJose/bestiario-catalogo/main/imagenes/",
   "especies": [
     {
@@ -2520,13 +2520,7 @@
       "siluetaPersonalizada": "",
       "ancestroCientifico": "Postosuchus kirkpatricki",
       "biomaVisual": "",
-      "galeria": [
-        {
-          "imagen": "crocodylus_porosus_gal_0.jpg",
-          "tipoArte": "Ilustración principal",
-          "descripcion": "Ilustración principal"
-        }
-      ],
+      "galeria": [],
       "ubicaciones": [
         {
           "etiqueta": "Territorio del Norte / Kakadu (Australia)",
@@ -16470,6 +16464,5 @@
         }
       ]
     }
-  ],
-  "actualizadoEn": "2026-12-31"
+  ]
 }
