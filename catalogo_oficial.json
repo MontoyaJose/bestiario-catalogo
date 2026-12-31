@@ -1,5 +1,5 @@
 {
-  "version": 5,
+  "version": 6,
   "baseImagenesUrl": "https://raw.githubusercontent.com/MontoyaJose/bestiario-catalogo/main/imagenes/",
   "especies": [
     {
@@ -951,7 +951,7 @@
       "notasComportamiento": "Los machos se congregan en árboles comunales ('leks') donde baten las alas, cuelgan boca abajo y sacuden sus plumas doradas para impresionar a las hembras.",
       "tipoSilueta": "AVE",
       "ancestroCientifico": "",
-      "imagenPortada": "",
+      "imagenPortada": "paradisaea_raggiana_portada.webp",
       "galeria": [],
       "ubicaciones": [
         {
@@ -986,7 +986,7 @@
       "notasComportamiento": "Prefiere matorrales más densos que el avestruz común, donde ramonea hojas y brotes de acacia y corre a más de 65 km/h ante depredadores.",
       "tipoSilueta": "AVE",
       "ancestroCientifico": "",
-      "imagenPortada": "",
+      "imagenPortada": "struthio_molybdophanes_portada.webp",
       "galeria": [],
       "ubicaciones": [
         {
@@ -1021,7 +1021,7 @@
       "notasComportamiento": "Durante el cortejo el macho despliega su abanico de plumas blancas cubriendo su cabeza y corre en círculos para atraer a las hembras.",
       "tipoSilueta": "AVE",
       "ancestroCientifico": "",
-      "imagenPortada": "",
+      "imagenPortada": "chlamydotis_macqueenii_portada.webp",
       "galeria": [],
       "ubicaciones": [
         {
@@ -1054,7 +1054,7 @@
       "cubiertaCorporal": "Piel lisa gris azulada con moteado claro y gruesa capa de grasa",
       "descripcionFisica": "El animal más grande y pesado que jamás ha existido en la Tierra; cuerpo fusiforme extremadamente largo, pliegues gulares expansibles, barbas filtradoras y pequeña aleta dorsal posterior.",
       "notasComportamiento": "Realiza migraciones oceánicas de miles de kilómetros, emite vocalizaciones de baja frecuencia audibles a cientos de kilómetros y consume hasta 4 toneladas de kril al día.",
-      "imagenPortada": "",
+      "imagenPortada": "balaenoptera_musculus_portada.webp",
       "tipoSilueta": "CETACEO",
       "siluetaPersonalizada": "V1:2.153|0.010 0.424,0.016 0.417,0.039 0.417,0.042 0.410,0.065 0.410,0.068 0.403,0.090 0.403,0.123 0.382,0.132 0.368,0.152 0.375,0.168 0.396,0.187 0.444,0.203 0.507,0.281 0.681,0.303 0.722,0.326 0.743,0.345 0.778,0.368 0.792,0.374 0.806,0.342 0.875,0.323 0.896,0.306 0.903,0.294 0.924,0.297 0.965,0.316 0.993,0.345 0.993,0.352 1.000,0.365 0.972,0.381 0.979,0.426 0.896,0.455 0.882,0.461 0.868,0.461 0.854,0.477 0.819,0.506 0.806,0.526 0.806,0.548 0.785,0.577 0.771,0.613 0.729,0.619 0.729,0.658 0.674,0.671 0.674,0.674 0.681,0.687 0.778,0.694 0.799,0.694 0.833,0.700 0.868,0.700 0.979,0.706 0.993,0.732 0.993,0.752 0.958,0.752 0.896,0.765 0.868,0.758 0.847,0.758 0.819,0.768 0.792,0.765 0.778,0.768 0.750,0.761 0.722,0.765 0.681,0.755 0.653,0.752 0.549,0.768 0.514,0.800 0.479,0.897 0.278,0.916 0.257,0.958 0.257,0.984 0.181,0.984 0.139,1.000 0.097,1.000 0.069,1.000 0.035,0.997 0.028,0.945 0.000,0.926 0.000,0.923 0.007,0.887 0.000,0.871 0.014,0.848 0.014,0.826 0.028,0.800 0.028,0.787 0.014,0.765 0.014,0.748 0.028,0.719 0.035,0.677 0.090,0.623 0.132,0.532 0.229,0.465 0.278,0.439 0.292,0.394 0.292,0.368 0.278,0.323 0.215,0.316 0.215,0.316 0.264,0.300 0.292,0.235 0.271,0.232 0.264,0.190 0.264,0.187 0.271,0.158 0.278,0.145 0.292,0.123 0.292,0.119 0.299,0.103 0.299,0.061 0.319,0.019 0.361,0.000 0.403",
       "ancestroCientifico": "",
@@ -1105,7 +1105,7 @@
       "notasComportamiento": "Superdepredador marino de los mares egipcios del Paleógeno; cazaba tiburones y ballenas más pequeñas como Dorudon.",
       "tipoSilueta": "CETACEO",
       "ancestroCientifico": "",
-      "imagenPortada": "",
+      "imagenPortada": "basilosaurus_isis_portada.webp",
       "galeria": [],
       "ubicaciones": [
         {
@@ -1140,7 +1140,7 @@
       "notasComportamiento": "Obtiene toda el agua que necesita de hojas de acacia y mimosas espinosas, sin depender de fuentes de agua abiertas.",
       "tipoSilueta": "CANIDO",
       "ancestroCientifico": "",
-      "imagenPortada": "",
+      "imagenPortada": "dorcatragus_megalotis_portada.webp",
       "galeria": [],
       "ubicaciones": [
         {
@@ -1175,7 +1175,7 @@
       "notasComportamiento": "Se alimenta principalmente de crustáceos planctónicos y pequeños invertebrados de aguas profundas.",
       "tipoSilueta": "PLACODERMO",
       "ancestroCientifico": "",
-      "imagenPortada": "",
+      "imagenPortada": "salmo_ohridanus_portada.webp",
       "galeria": [],
       "ubicaciones": [
         {
@@ -1210,7 +1210,7 @@
       "notasComportamiento": "Puede desplazarse fuera del agua sobre tierra húmeda usando sus aletas pectorales musculosas para buscar nuevas charcas.",
       "tipoSilueta": "PLACODERMO",
       "ancestroCientifico": "",
-      "imagenPortada": "",
+      "imagenPortada": "polypterus_senegalus_portada.webp",
       "galeria": [],
       "ubicaciones": [
         {
@@ -1245,7 +1245,7 @@
       "notasComportamiento": "Permanecía en la columna de agua filtrando partículas y huyendo con giros rápidos gracias a su cola heterocerca invertida.",
       "tipoSilueta": "PLACODERMO",
       "ancestroCientifico": "",
-      "imagenPortada": "",
+      "imagenPortada": "birkenia_elegans_portada.webp",
       "galeria": [],
       "ubicaciones": [
         {
@@ -1280,7 +1280,7 @@
       "notasComportamiento": "Se extinguió en libertad en 1927 y fue rescatado a partir de apenas doce ejemplares en cautiverio; hoy recorre de nuevo los bosques bielorrusos.",
       "tipoSilueta": "CERATOPSIDO",
       "ancestroCientifico": "",
-      "imagenPortada": "",
+      "imagenPortada": "bison_bonasus_portada.webp",
       "galeria": [],
       "ubicaciones": [
         {
@@ -1315,7 +1315,7 @@
       "notasComportamiento": "Visita saladeros naturales en los claros selváticos para obtener sodio y calcio esenciales en su dieta folívora.",
       "tipoSilueta": "CANIDO",
       "ancestroCientifico": "",
-      "imagenPortada": "",
+      "imagenPortada": "tragelaphus_eurycerus_portada.webp",
       "galeria": [],
       "ubicaciones": [
         {
@@ -1350,7 +1350,7 @@
       "notasComportamiento": "Vive en sociedades matriarcales sumamente cooperativas que resuelven conflictos mediante vínculos sociales y empáticos.",
       "tipoSilueta": "URSIDO",
       "ancestroCientifico": "",
-      "imagenPortada": "",
+      "imagenPortada": "pan_paniscus_portada.webp",
       "galeria": [],
       "ubicaciones": [
         {
@@ -1385,7 +1385,7 @@
       "notasComportamiento": "Barría el sedimento blando ingiriendo algas, lodo rico en materia orgánica y pequeños invertebrados.",
       "tipoSilueta": "PLACODERMO",
       "ancestroCientifico": "",
-      "imagenPortada": "",
+      "imagenPortada": "bothriolepis_canadensis_portada.webp",
       "galeria": [],
       "ubicaciones": [
         {
@@ -1418,7 +1418,7 @@
       "cubiertaCorporal": "Piel gruesa con escamas poligonales sin plumas",
       "descripcionFisica": "Saurópodo colosal de extremidades delanteras más largas que las traseras, dorso inclinado, cuello larguísimo elevado hacia las copas y cresta nasal abovedada.",
       "notasComportamiento": "Ramoneaba en los estratos más altos de araucarias y coníferas a más de 9 metros de altura, desplazándose en manadas para sostener su enorme gasto energético.",
-      "imagenPortada": "",
+      "imagenPortada": "brachiosaurus_altithorax_portada.webp",
       "tipoSilueta": "SAUROPODO",
       "siluetaPersonalizada": "V1:1.707|0.011 0.820,0.105 0.808,0.175 0.778,0.274 0.719,0.312 0.719,0.326 0.737,0.354 0.737,0.361 0.749,0.358 0.856,0.337 0.934,0.337 0.958,0.330 0.994,0.333 1.000,0.382 0.994,0.365 0.964,0.368 0.922,0.375 0.892,0.393 0.862,0.407 0.790,0.414 0.790,0.421 0.802,0.428 0.832,0.428 0.976,0.421 0.988,0.425 0.994,0.474 0.994,0.477 0.988,0.456 0.958,0.456 0.868,0.463 0.838,0.463 0.778,0.467 0.772,0.495 0.772,0.523 0.754,0.530 0.766,0.533 0.922,0.540 0.952,0.537 0.988,0.551 1.000,0.565 0.994,0.558 0.964,0.558 0.940,0.561 0.934,0.561 0.886,0.572 0.814,0.572 0.766,0.589 0.737,0.593 0.743,0.596 0.802,0.614 0.856,0.635 0.952,0.632 0.988,0.635 0.994,0.656 0.994,0.660 0.988,0.656 0.970,0.656 0.898,0.649 0.880,0.649 0.844,0.635 0.766,0.635 0.731,0.639 0.725,0.642 0.653,0.656 0.617,0.663 0.581,0.663 0.533,0.660 0.527,0.663 0.509,0.674 0.491,0.702 0.467,0.740 0.419,0.814 0.293,0.870 0.156,0.905 0.084,0.919 0.072,0.968 0.072,0.993 0.090,1.000 0.072,0.993 0.060,0.989 0.024,0.982 0.012,0.968 0.018,0.933 0.000,0.905 0.006,0.888 0.018,0.853 0.060,0.737 0.257,0.674 0.335,0.604 0.377,0.565 0.377,0.561 0.383,0.533 0.389,0.389 0.515,0.358 0.557,0.295 0.605,0.225 0.689,0.158 0.754,0.088 0.796,0.035 0.808,0.032 0.814,0.000 0.814,0.000 0.820",
       "ancestroCientifico": "",
@@ -1463,7 +1463,7 @@
       "notasComportamiento": "Ornitópodo bípedo ágil que habitó las islas subtropicales de Bohemia central durante el Cenomaniense.",
       "tipoSilueta": "TEROPODO",
       "ancestroCientifico": "",
-      "imagenPortada": "",
+      "imagenPortada": "burianosaurus_augustai_portada.webp",
       "galeria": [],
       "ubicaciones": [
         {
@@ -1498,7 +1498,7 @@
       "notasComportamiento": "Se mueve en manadas cohesionadas de 8 a 20 animales por senderos selváticos cerrados para evitar leopardos.",
       "tipoSilueta": "CERATOPSIDO",
       "ancestroCientifico": "",
-      "imagenPortada": "",
+      "imagenPortada": "syncerus_caffer_nanus_portada.webp",
       "galeria": [],
       "ubicaciones": [
         {
@@ -1533,7 +1533,7 @@
       "notasComportamiento": "Tras desaparecer en libertad en 1969, fue reintroducido con gran éxito en las estepas de Mongolia, donde hoy galopan más de 800 ejemplares libres.",
       "tipoSilueta": "CANIDO",
       "ancestroCientifico": "",
-      "imagenPortada": "",
+      "imagenPortada": "equus_ferus_przewalskii_portada.webp",
       "galeria": [],
       "ubicaciones": [
         {
@@ -1568,7 +1568,7 @@
       "notasComportamiento": "Especie en Peligro Crítico protegida por programas de cría y liberación en los ríos Cojedes, Capanaparo y Apure; excava nidos en playas arenosas durante la estación seca.",
       "tipoSilueta": "COCODRILO",
       "ancestroCientifico": "Postosuchus kirkpatricki",
-      "imagenPortada": "",
+      "imagenPortada": "crocodylus_intermedius_portada.webp",
       "galeria": [],
       "ubicaciones": [
         {
@@ -1615,7 +1615,7 @@
       "notasComportamiento": "Forma bandadas pequeñas cerca de pozas del desierto de Wadi Rum alimentándose de semillas y brotes de plantas áridas.",
       "tipoSilueta": "AVE",
       "ancestroCientifico": "",
-      "imagenPortada": "",
+      "imagenPortada": "carpodacus_synoicus_portada.webp",
       "galeria": [],
       "ubicaciones": [
         {
@@ -1650,7 +1650,7 @@
       "notasComportamiento": "Arborícola y territorial; cuando se siente amenazado infla su cuerpo, sisea y cambia rápidamente de tonalidad entre ramas de sangre de drago.",
       "tipoSilueta": "LAGARTO",
       "ancestroCientifico": "",
-      "imagenPortada": "",
+      "imagenPortada": "chamaeleo_monachus_portada.webp",
       "galeria": [],
       "ubicaciones": [
         {
@@ -1753,7 +1753,7 @@
       "cubiertaCorporal": "Concha cónica recta (ortocono) calcárea con cámaras de flotación",
       "descripcionFisica": "Cefalópodo gigante con una larga concha cónica rígida dividida en cámaras conectadas por un sifúnculo, tentáculos musculosos y un pico córneo capaz de triturar caparazones.",
       "notasComportamiento": "Depredador de emboscada que regulaba su flotabilidad mediante gas y líquido dentro de las cámaras de su concha.",
-      "imagenPortada": "",
+      "imagenPortada": "cameroceras_trentonense_portada.webp",
       "tipoSilueta": "ORTOCONO",
       "siluetaPersonalizada": "V1:2.165|0.996 0.026,0.968 0.070,0.904 0.113,0.884 0.139,0.863 0.148,0.831 0.183,0.819 0.183,0.787 0.217,0.775 0.217,0.751 0.243,0.715 0.261,0.695 0.287,0.647 0.313,0.622 0.348,0.486 0.426,0.474 0.443,0.394 0.496,0.378 0.522,0.357 0.530,0.345 0.548,0.305 0.565,0.273 0.600,0.257 0.574,0.229 0.643,0.245 0.652,0.261 0.617,0.253 0.661,0.229 0.704,0.237 0.748,0.233 0.783,0.229 0.791,0.225 0.765,0.217 0.757,0.213 0.765,0.213 0.817,0.201 0.843,0.197 0.843,0.201 0.783,0.193 0.765,0.169 0.809,0.149 0.817,0.141 0.835,0.137 0.861,0.141 0.904,0.153 0.930,0.177 0.922,0.165 0.957,0.149 0.957,0.129 0.922,0.120 0.835,0.100 0.861,0.092 0.852,0.120 0.783,0.124 0.757,0.116 0.748,0.056 0.896,0.040 0.974,0.040 1.000,0.036 1.000,0.036 0.983,0.056 0.852,0.108 0.722,0.100 0.713,0.044 0.774,0.024 0.817,0.024 0.843,0.020 0.843,0.016 0.835,0.020 0.791,0.040 0.748,0.000 0.730,0.016 0.696,0.012 0.652,0.032 0.617,0.048 0.617,0.052 0.591,0.032 0.548,0.000 0.513,0.000 0.496,0.012 0.496,0.024 0.513,0.032 0.496,0.032 0.452,0.056 0.400,0.060 0.374,0.064 0.400,0.080 0.417,0.068 0.443,0.068 0.461,0.080 0.478,0.104 0.426,0.116 0.357,0.133 0.330,0.133 0.304,0.141 0.287,0.145 0.243,0.173 0.200,0.193 0.200,0.201 0.183,0.225 0.165,0.257 0.165,0.305 0.139,0.430 0.122,0.434 0.113,0.514 0.104,0.518 0.096,0.618 0.087,0.622 0.078,0.695 0.070,0.731 0.052,0.775 0.052,0.783 0.035,0.799 0.043,0.855 0.017,0.863 0.026,0.904 0.026,0.908 0.017,0.944 0.017,0.948 0.009,0.996 0.000,1.000 0.009",
       "ancestroCientifico": "",
@@ -1798,7 +1798,7 @@
       "notasComportamiento": "Pasa casi toda su vida en las copas de los árboles comiendo hojas y helechos y puede saltar hasta 18 metros al suelo sin hacerse daño.",
       "tipoSilueta": "URSIDO",
       "ancestroCientifico": "",
-      "imagenPortada": "",
+      "imagenPortada": "dendrolagus_goodfellowi_portada.webp",
       "galeria": [],
       "ubicaciones": [
         {
@@ -1833,7 +1833,7 @@
       "notasComportamiento": "Sufrió una drástica reducción histórica por captura ilegal para hibridación con canarios; hoy es símbolo nacional de conservación en Venezuela.",
       "tipoSilueta": "AVE",
       "ancestroCientifico": "Allosaurus fragilis",
-      "imagenPortada": "",
+      "imagenPortada": "spinus_cucullatus_portada.webp",
       "galeria": [],
       "ubicaciones": [
         {
@@ -1886,7 +1886,7 @@
       "notasComportamiento": "Teje nidos profundos entre tallos verticales de carrizo sobre el agua y migra miles de kilómetros hasta África oriental en invierno.",
       "tipoSilueta": "AVE",
       "ancestroCientifico": "",
-      "imagenPortada": "",
+      "imagenPortada": "acrocephalus_griseldis_portada.webp",
       "galeria": [],
       "ubicaciones": [
         {
@@ -1921,7 +1921,7 @@
       "notasComportamiento": "Construye diques y madrigueras con ramas que crean humedales vitales para anfibios, peces y aves acuáticas.",
       "tipoSilueta": "URSIDO",
       "ancestroCientifico": "",
-      "imagenPortada": "",
+      "imagenPortada": "castor_fiber_portada.webp",
       "galeria": [],
       "ubicaciones": [
         {
@@ -1991,7 +1991,7 @@
       "notasComportamiento": "Rastreaba el fondo de los arroyos alimentándose de gusanos y materia orgánica mientras eludía a los escorpiones marinos.",
       "tipoSilueta": "PLACODERMO",
       "ancestroCientifico": "",
-      "imagenPortada": "",
+      "imagenPortada": "cephalaspis_lyelli_portada.webp",
       "galeria": [],
       "ubicaciones": [
         {
@@ -2026,7 +2026,7 @@
       "notasComportamiento": "Ágil y social; se desplaza en tropas de hasta 30 individuos comiendo frutos, flores e insectos.",
       "tipoSilueta": "URSIDO",
       "ancestroCientifico": "",
-      "imagenPortada": "",
+      "imagenPortada": "cercopithecus_sclateri_portada.webp",
       "galeria": [],
       "ubicaciones": [
         {
@@ -2061,7 +2061,7 @@
       "notasComportamiento": "Vive en pequeños grupos familiares silenciosos que se alimentan de frutos, brotes e insectos en el estrato medio del bosque.",
       "tipoSilueta": "URSIDO",
       "ancestroCientifico": "",
-      "imagenPortada": "",
+      "imagenPortada": "cercopithecus_erythrogaster_portada.webp",
       "galeria": [],
       "ubicaciones": [
         {
@@ -2096,7 +2096,7 @@
       "notasComportamiento": "Altamente social en manadas de 10 a 30 individuos en los esteros llaneros; excelente nadador capaz de permanecer sumergido varios minutos ante depredadores.",
       "tipoSilueta": "URSIDO",
       "ancestroCientifico": "",
-      "imagenPortada": "",
+      "imagenPortada": "hydrochoerus_hydrochaeris_portada.webp",
       "galeria": [],
       "ubicaciones": [
         {
@@ -2155,7 +2155,7 @@
       "notasComportamiento": "Los chimpancés de Bossou transmiten culturalmente de generación en generación el uso de yunques y martillos de piedra para partir nueces de palma.",
       "tipoSilueta": "URSIDO",
       "ancestroCientifico": "",
-      "imagenPortada": "",
+      "imagenPortada": "pan_troglodytes_verus_portada.webp",
       "galeria": [],
       "ubicaciones": [
         {
@@ -2190,7 +2190,7 @@
       "notasComportamiento": "A menudo se posa directamente en las flores de frailejón (Espeletia) para ahorrar energía en el frío extremo y entra en sopor nocturno para sobrevivir a las heladas.",
       "tipoSilueta": "AVE",
       "ancestroCientifico": "Allosaurus fragilis",
-      "imagenPortada": "",
+      "imagenPortada": "oxypogon_lindenii_portada.webp",
       "galeria": [],
       "ubicaciones": [
         {
@@ -2231,7 +2231,7 @@
       "notasComportamiento": "Cruza a nado ríos caudalosos entre islas de bosques tugai y emite profundos bramidos durante el otoño.",
       "tipoSilueta": "CANIDO",
       "ancestroCientifico": "",
-      "imagenPortada": "",
+      "imagenPortada": "cervus_hanglu_bactrianus_portada.webp",
       "galeria": [],
       "ubicaciones": [
         {
@@ -2266,7 +2266,7 @@
       "notasComportamiento": "Las turberas irlandesas conservaron cientos de esqueletos completos; los machos exhibían sus enormes astas durante el celo en praderas abiertas.",
       "tipoSilueta": "CANIDO",
       "ancestroCientifico": "",
-      "imagenPortada": "",
+      "imagenPortada": "megaloceros_giganteus_portada.webp",
       "galeria": [],
       "ubicaciones": [
         {
@@ -2301,7 +2301,7 @@
       "notasComportamiento": "Se comunica mediante sonoros crotoreos con el pico y realiza migraciones épicas de más de 10,000 km hasta el sur de África.",
       "tipoSilueta": "AVE",
       "ancestroCientifico": "",
-      "imagenPortada": "",
+      "imagenPortada": "ciconia_ciconia_portada.webp",
       "galeria": [],
       "ubicaciones": [
         {
@@ -2336,7 +2336,7 @@
       "notasComportamiento": "A diferencia de la cigüeña blanca, evita las ciudades y construye enormes nidos en robles y pinos centenarios.",
       "tipoSilueta": "AVE",
       "ancestroCientifico": "",
-      "imagenPortada": "",
+      "imagenPortada": "ciconia_nigra_portada.webp",
       "galeria": [],
       "ubicaciones": [
         {
@@ -2371,7 +2371,7 @@
       "notasComportamiento": "En época de reproducción los machos defienden pequeños territorios en arenas comunales ('leks') para atraer a las hembras.",
       "tipoSilueta": "CANIDO",
       "ancestroCientifico": "",
-      "imagenPortada": "",
+      "imagenPortada": "kobus_kob_portada.webp",
       "galeria": [],
       "ubicaciones": [
         {
@@ -2441,7 +2441,7 @@
       "notasComportamiento": "Sus pezuñas alargadas le permiten caminar y galopar con facilidad en aguas pantanosas de hasta 40 cm de profundidad.",
       "tipoSilueta": "CANIDO",
       "ancestroCientifico": "",
-      "imagenPortada": "",
+      "imagenPortada": "kobus_megaceros_portada.webp",
       "galeria": [],
       "ubicaciones": [
         {
@@ -2476,7 +2476,7 @@
       "notasComportamiento": "El cocodrilo más terrestre y ágil del género; capaz de galopar brevemente en tierra firme y saltar verticalmente para atrapar jutías y aves de las ramas.",
       "tipoSilueta": "COCODRILO",
       "ancestroCientifico": "",
-      "imagenPortada": "",
+      "imagenPortada": "crocodylus_rhombifer_portada.webp",
       "galeria": [],
       "ubicaciones": [
         {
@@ -2566,7 +2566,7 @@
       "notasComportamiento": "En Gambia habita tanto los manglares del río como estanques sagrados donde convive pacíficamente cerca de comunidades locales.",
       "tipoSilueta": "COCODRILO",
       "ancestroCientifico": "",
-      "imagenPortada": "",
+      "imagenPortada": "crocodylus_suchus_portada.webp",
       "galeria": [],
       "ubicaciones": [
         {
@@ -2601,7 +2601,7 @@
       "notasComportamiento": "Construye montículos de vegetación en descomposición para incubar sus huevos y vigila celosamente a las crías recién nacidas.",
       "tipoSilueta": "COCODRILO",
       "ancestroCientifico": "",
-      "imagenPortada": "",
+      "imagenPortada": "crocodylus_siamensis_portada.webp",
       "galeria": [],
       "ubicaciones": [
         {
@@ -2636,7 +2636,7 @@
       "notasComportamiento": "En Ghost Ranch se hallaron cientos de esqueletos juntos, revelando que se reunían masivamente en torno a fuentes de agua.",
       "tipoSilueta": "TEROPODO",
       "ancestroCientifico": "",
-      "imagenPortada": "",
+      "imagenPortada": "coelophysis_bauri_portada.webp",
       "galeria": [],
       "ubicaciones": [
         {
@@ -2671,7 +2671,7 @@
       "notasComportamiento": "Depende principalmente del néctar de las flores de Pelliciera rhizophorae, defendiendo su territorio entre raíces aéreas.",
       "tipoSilueta": "AVE",
       "ancestroCientifico": "Allosaurus fragilis",
-      "imagenPortada": "",
+      "imagenPortada": "amazilia_boucardi_portada.webp",
       "galeria": [],
       "ubicaciones": [
         {
@@ -2706,7 +2706,7 @@
       "notasComportamiento": "Defiende con energía territorios de cactus y arbustos en flor en los valles de Aguán y Santa Bárbara, complementando el néctar con diminutos artrópodos.",
       "tipoSilueta": "AVE",
       "ancestroCientifico": "",
-      "imagenPortada": "",
+      "imagenPortada": "amazilia_luciae_portada.webp",
       "galeria": [],
       "ubicaciones": [
         {
@@ -2741,7 +2741,7 @@
       "notasComportamiento": "Mueve independientemente sus raquetas caudales en danzas aéreas hipnóticas para cortejar a las hembras.",
       "tipoSilueta": "AVE",
       "ancestroCientifico": "Allosaurus fragilis",
-      "imagenPortada": "",
+      "imagenPortada": "loddigesia_mirabilis_portada.webp",
       "galeria": [],
       "ubicaciones": [
         {
@@ -2776,7 +2776,7 @@
       "notasComportamiento": "Sus largas plumas de la cola producen un zumbido vibrante durante el vuelo nupcial; es un polinizador esencial de la flora nativa jamaicana.",
       "tipoSilueta": "AVE",
       "ancestroCientifico": "",
-      "imagenPortada": "",
+      "imagenPortada": "trochilus_polytmus_portada.webp",
       "galeria": [],
       "ubicaciones": [
         {
@@ -2811,7 +2811,7 @@
       "notasComportamiento": "Se alimenta de néctar de bromelias y heliconias en el sotobosque nublado, defendiendo activamente sus parches de flores con vuelos acrobáticos.",
       "tipoSilueta": "AVE",
       "ancestroCientifico": "Allosaurus fragilis",
-      "imagenPortada": "",
+      "imagenPortada": "hylonympha_macrocerca_portada.webp",
       "galeria": [],
       "ubicaciones": [
         {
@@ -2846,7 +2846,7 @@
       "notasComportamiento": "Se posa en ramas altas para atrapar insectos al vuelo y migra cada otoño hasta Sudán y Etiopía para pasar el invierno.",
       "tipoSilueta": "AVE",
       "ancestroCientifico": "",
-      "imagenPortada": "",
+      "imagenPortada": "oenanthe_cypriaca_portada.webp",
       "galeria": [],
       "ubicaciones": [
         {
@@ -2881,7 +2881,7 @@
       "notasComportamiento": "Los machos lanzan potentes coros rugientes al amanecer para marcar territorio desde la copa de los árboles más altos.",
       "tipoSilueta": "URSIDO",
       "ancestroCientifico": "",
-      "imagenPortada": "",
+      "imagenPortada": "colobus_vellerosus_portada.webp",
       "galeria": [],
       "ubicaciones": [
         {
@@ -2951,7 +2951,7 @@
       "notasComportamiento": "Posee un estómago multicámara especializado para fermentar hojas maduras, brotes y frutos verdes.",
       "tipoSilueta": "URSIDO",
       "ancestroCientifico": "",
-      "imagenPortada": "",
+      "imagenPortada": "piliocolobus_badius_temminckii_portada.webp",
       "galeria": [],
       "ubicaciones": [
         {
@@ -2986,7 +2986,7 @@
       "notasComportamiento": "Se asocia frecuentemente con el mono diana para alertarse mutuamente ante chimpancés cazadores y leopardos.",
       "tipoSilueta": "URSIDO",
       "ancestroCientifico": "",
-      "imagenPortada": "",
+      "imagenPortada": "piliocolobus_badius_portada.webp",
       "galeria": [],
       "ubicaciones": [
         {
@@ -3021,7 +3021,7 @@
       "notasComportamiento": "Nocturna y ágil trepadora; emplea su larga cola prensil para desplazarse entre ramas musgosas cazando insectos y consumiendo frutos silvestres.",
       "tipoSilueta": "CANIDO",
       "ancestroCientifico": "",
-      "imagenPortada": "",
+      "imagenPortada": "marmosa_tyleriana_portada.webp",
       "galeria": [],
       "ubicaciones": [
         {
@@ -3062,7 +3062,7 @@
       "notasComportamiento": "Estrictamente nocturno; cava pequeñas madrigueras en suelos aluviales blandos y tiene apenas una o dos crías al año.",
       "tipoSilueta": "CANIDO",
       "ancestroCientifico": "",
-      "imagenPortada": "",
+      "imagenPortada": "bunolagus_monticularis_portada.webp",
       "galeria": [],
       "ubicaciones": [
         {
@@ -3097,7 +3097,7 @@
       "notasComportamiento": "De hábitos crepusculares y nocturnos; permanece inmóvil entre pastos altos durante el día y huye en zigzag veloz si detecta depredadores.",
       "tipoSilueta": "CANIDO",
       "ancestroCientifico": "",
-      "imagenPortada": "",
+      "imagenPortada": "sylvilagus_varynaensis_portada.webp",
       "galeria": [],
       "ubicaciones": [
         {
@@ -3138,7 +3138,7 @@
       "notasComportamiento": "El sonido 'co' advierte a otros machos y el 'quí' atrae a las hembras; sus huevos se desarrollan directamente en pequeñas ranas sin etapa de renacuajo.",
       "tipoSilueta": "ANFIBIO",
       "ancestroCientifico": "",
-      "imagenPortada": "",
+      "imagenPortada": "eleutherodactylus_coqui_portada.webp",
       "galeria": [],
       "ubicaciones": [
         {
@@ -3278,7 +3278,7 @@
       "notasComportamiento": "Llegó a reducirse a solo 13 ejemplares en 1975; gracias a décadas de conservación hoy vuela nuevamente en El Yunque, Río Abajo y Maricao.",
       "tipoSilueta": "AVE",
       "ancestroCientifico": "",
-      "imagenPortada": "",
+      "imagenPortada": "amazona_vittata_portada.webp",
       "galeria": [],
       "ubicaciones": [
         {
@@ -3319,7 +3319,7 @@
       "notasComportamiento": "Nadaba ondulando su larga cola como una anguila para emboscar peces entre raíces sumergidas.",
       "tipoSilueta": "ANFIBIO",
       "ancestroCientifico": "",
-      "imagenPortada": "",
+      "imagenPortada": "crassigyrinus_scoticus_portada.webp",
       "galeria": [],
       "ubicaciones": [
         {
@@ -3354,7 +3354,7 @@
       "notasComportamiento": "Planeaba sobre mares poco profundos y playas insulares cazando pequeños vertebrados y crustáceos.",
       "tipoSilueta": "PTEROSAURIO",
       "ancestroCientifico": "",
-      "imagenPortada": "",
+      "imagenPortada": "cretornis_hlavaci_portada.webp",
       "galeria": [],
       "ubicaciones": [
         {
@@ -3389,7 +3389,7 @@
       "notasComportamiento": "Superdepredador del continente antártico jurásico cuando aún estaba unido a Gondwana y cubierto de bosques templados.",
       "tipoSilueta": "TEROPODO",
       "ancestroCientifico": "",
-      "imagenPortada": "",
+      "imagenPortada": "cryolophosaurus_ellioti_portada.webp",
       "galeria": [],
       "ubicaciones": [
         {
@@ -3459,7 +3459,7 @@
       "notasComportamiento": "Diurna y muy ágil; caza lagartijas, ranas e insectos grandes entre rocas y matorrales de la sierra de Kyrenia.",
       "tipoSilueta": "SERPIENTE",
       "ancestroCientifico": "",
-      "imagenPortada": "",
+      "imagenPortada": "hierophis_cypriensis_portada.webp",
       "galeria": [],
       "ubicaciones": [
         {
@@ -3494,7 +3494,7 @@
       "notasComportamiento": "Cazador nocturno y crepuscular ágil tanto en el suelo como en los árboles y el agua; controla poblaciones de roedores, aves y reptiles pequeños.",
       "tipoSilueta": "FELIDO",
       "ancestroCientifico": "Proailurus lemanensis",
-      "imagenPortada": "",
+      "imagenPortada": "leopardus_pardalis_portada.webp",
       "galeria": [],
       "ubicaciones": [
         {
@@ -3559,7 +3559,7 @@
       "notasComportamiento": "Para anidar, la hembra se sella dentro del hueco de un árbol gigante dejando solo una rendija por donde el macho la alimenta durante meses.",
       "tipoSilueta": "AVE",
       "ancestroCientifico": "",
-      "imagenPortada": "",
+      "imagenPortada": "buceros_rhinoceros_portada.webp",
       "galeria": [],
       "ubicaciones": [
         {
@@ -3594,7 +3594,7 @@
       "notasComportamiento": "Las parejas excavan enormes cráteres en la arena donde depositan miles de huevos y defienden a sus crías con ferocidad.",
       "tipoSilueta": "PLACODERMO",
       "ancestroCientifico": "",
-      "imagenPortada": "",
+      "imagenPortada": "boulengerochromis_microlepis_portada.webp",
       "galeria": [],
       "ubicaciones": [
         {
@@ -3629,7 +3629,7 @@
       "notasComportamiento": "Modelo famoso de biología evolutiva; patrulla aguas abiertas para cazar peces pequeños y forma parejas monógamas que custodian ferozmente a sus alevines.",
       "tipoSilueta": "PLACODERMO",
       "ancestroCientifico": "",
-      "imagenPortada": "",
+      "imagenPortada": "amphilophus_sagittae_portada.webp",
       "galeria": [],
       "ubicaciones": [
         {
@@ -3664,7 +3664,7 @@
       "notasComportamiento": "Incubador bucal materno: la hembra guarda los huevos fecundados y las crías dentro de su boca durante tres semanas para protegerlos.",
       "tipoSilueta": "PLACODERMO",
       "ancestroCientifico": "",
-      "imagenPortada": "",
+      "imagenPortada": "labidochromis_caeruleus_portada.webp",
       "galeria": [],
       "ubicaciones": [
         {
@@ -3697,7 +3697,7 @@
       "cubiertaCorporal": "Plumaje negro lustroso, collarín blanco algodonoso y cabeza desnuda",
       "descripcionFisica": "Una de las aves voladoras de mayor envergadura del planeta (hasta 3,3 metros), con plumas primarias separadas como dedos, cresta carnosa en los machos y pico ganchudo.",
       "notasComportamiento": "Planea durante horas casi sin aletear aprovechando corrientes térmicas de montaña; cumple un papel ecológico vital limpiando carroña en ecosistemas andinos.",
-      "imagenPortada": "",
+      "imagenPortada": "vultur_gryphus_portada.webp",
       "tipoSilueta": "AVE",
       "siluetaPersonalizada": "V1:1.754|0.041 0.000,0.038 0.012,0.075 0.078,0.072 0.084,0.058 0.084,0.041 0.072,0.027 0.072,0.027 0.078,0.092 0.126,0.099 0.144,0.096 0.150,0.003 0.150,0.000 0.156,0.014 0.168,0.058 0.180,0.089 0.198,0.085 0.210,0.024 0.210,0.020 0.216,0.038 0.228,0.113 0.234,0.116 0.240,0.113 0.251,0.065 0.269,0.058 0.281,0.061 0.287,0.109 0.287,0.116 0.281,0.119 0.293,0.106 0.311,0.096 0.311,0.092 0.323,0.109 0.323,0.123 0.353,0.143 0.353,0.191 0.389,0.225 0.461,0.235 0.461,0.259 0.503,0.273 0.503,0.307 0.563,0.314 0.563,0.348 0.599,0.355 0.593,0.386 0.635,0.382 0.671,0.375 0.683,0.314 0.743,0.283 0.760,0.276 0.772,0.300 0.820,0.314 0.826,0.328 0.844,0.338 0.844,0.348 0.862,0.358 0.862,0.375 0.880,0.396 0.880,0.399 0.886,0.423 0.880,0.437 0.790,0.437 0.754,0.451 0.737,0.468 0.737,0.488 0.725,0.495 0.737,0.563 0.784,0.580 0.784,0.604 0.802,0.638 0.814,0.676 0.850,0.689 0.856,0.700 0.850,0.706 0.868,0.717 0.868,0.724 0.886,0.734 0.880,0.737 0.892,0.744 0.892,0.775 0.952,0.778 0.946,0.775 0.922,0.782 0.910,0.795 0.904,0.805 0.922,0.812 0.952,0.840 1.000,0.846 0.994,0.829 0.940,0.826 0.922,0.829 0.904,0.870 0.976,0.887 0.988,0.898 0.976,0.911 0.994,0.935 1.000,0.939 0.988,0.932 0.970,0.891 0.886,0.898 0.880,0.915 0.904,0.942 0.922,0.969 0.922,0.952 0.892,0.956 0.886,0.990 0.892,1.000 0.880,0.997 0.868,0.962 0.832,0.956 0.832,0.874 0.760,0.846 0.725,0.805 0.689,0.727 0.647,0.625 0.611,0.577 0.581,0.567 0.563,0.567 0.551,0.573 0.539,0.587 0.521,0.604 0.539,0.608 0.533,0.604 0.479,0.577 0.443,0.563 0.461,0.546 0.467,0.532 0.497,0.529 0.551,0.512 0.557,0.505 0.545,0.505 0.503,0.512 0.485,0.457 0.461,0.427 0.437,0.379 0.371,0.300 0.246,0.253 0.186",
       "ancestroCientifico": "Allosaurus fragilis",
@@ -3748,7 +3748,7 @@
       "notasComportamiento": "Vive en colonias con centinelas que lanzan ladridos agudos; sus patas húmedas funcionan como ventosas para trepar rocas lisas.",
       "tipoSilueta": "URSIDO",
       "ancestroCientifico": "",
-      "imagenPortada": "",
+      "imagenPortada": "procavia_capensis_portada.webp",
       "galeria": [],
       "ubicaciones": [
         {
@@ -3783,7 +3783,7 @@
       "notasComportamiento": "Conocida como la jardinera del bosque por dispersar semillas de gran tamaño a través de sus rutas fijas hacia ríos y lagunas.",
       "tipoSilueta": "URSIDO",
       "ancestroCientifico": "",
-      "imagenPortada": "",
+      "imagenPortada": "tapirus_terrestris_portada.webp",
       "galeria": [],
       "ubicaciones": [
         {
@@ -3848,7 +3848,7 @@
       "notasComportamiento": "Construye extensas redes de madrigueras comunales y cuida de las crías de forma cooperativa entre varias hembras.",
       "tipoSilueta": "CANIDO",
       "ancestroCientifico": "",
-      "imagenPortada": "",
+      "imagenPortada": "octodon_degus_portada.webp",
       "galeria": [],
       "ubicaciones": [
         {
@@ -3883,7 +3883,7 @@
       "notasComportamiento": "Utilizaba sus peculiares colmillos en forma de gancho para descortezar árboles, doblar ramas altas y desenterrar raíces.",
       "tipoSilueta": "PROBOSCIDEO",
       "ancestroCientifico": "",
-      "imagenPortada": "",
+      "imagenPortada": "deinotherium_giganteum_portada.webp",
       "galeria": [],
       "ubicaciones": [
         {
@@ -3918,7 +3918,7 @@
       "notasComportamiento": "Escupe chorros de agua con la boca para aturdir y concentrar bancos de peces antes de capturarlos.",
       "tipoSilueta": "CETACEO",
       "ancestroCientifico": "",
-      "imagenPortada": "",
+      "imagenPortada": "orcaella_brevirostris_portada.webp",
       "galeria": [],
       "ubicaciones": [
         {
@@ -3953,7 +3953,7 @@
       "notasComportamiento": "Se pone de pie sobre sus patas traseras para alcanzar ramas altas de arbustos espinosos y huye con cuello estirado y cola vertical.",
       "tipoSilueta": "CANIDO",
       "ancestroCientifico": "",
-      "imagenPortada": "",
+      "imagenPortada": "ammodorcas_clarkei_portada.webp",
       "galeria": [],
       "ubicaciones": [
         {
@@ -3986,7 +3986,7 @@
       "cubiertaCorporal": "Piel glandular sin escamas con alta vela dorsal vascularizada",
       "descripcionFisica": "Sinápsido depredador (más emparentado con los mamíferos que con los dinosaurios) dotado de una enorme vela dorsal sostenida por espinas neurales alargadas y dentición diferenciada.",
       "notasComportamiento": "Su vela dorsal actuaba como intercambiador térmico para calentarse rápidamente al amanecer y cazar antes que sus presas.",
-      "imagenPortada": "",
+      "imagenPortada": "dimetrodon_grandis_portada.webp",
       "tipoSilueta": "SINAPSIDO_VELA",
       "siluetaPersonalizada": "V1:1.873|0.013 0.976,0.151 0.976,0.395 0.934,0.405 0.970,0.441 1.000,0.463 0.988,0.437 0.976,0.431 0.964,0.437 0.946,0.460 0.952,0.502 0.934,0.547 0.988,0.601 0.994,0.592 0.976,0.572 0.976,0.559 0.952,0.756 0.934,0.756 0.964,0.765 0.982,0.820 1.000,0.823 0.994,0.817 0.982,0.797 0.976,0.788 0.958,0.807 0.916,0.855 0.958,0.868 0.982,0.913 0.994,0.920 0.988,0.916 0.976,0.884 0.964,0.849 0.910,0.846 0.892,0.865 0.855,0.907 0.819,0.939 0.825,0.961 0.843,0.981 0.795,0.949 0.789,0.929 0.759,0.932 0.747,0.945 0.753,0.958 0.777,0.974 0.759,0.987 0.771,0.994 0.753,1.000 0.711,0.965 0.651,0.936 0.627,0.881 0.633,0.871 0.614,0.859 0.614,0.839 0.554,0.807 0.542,0.804 0.434,0.781 0.380,0.785 0.331,0.759 0.271,0.752 0.193,0.730 0.187,0.717 0.163,0.704 0.084,0.701 0.078,0.691 0.090,0.682 0.078,0.653 0.006,0.653 0.030,0.646 0.042,0.633 0.042,0.617 0.000,0.621 0.036,0.614 0.048,0.592 0.054,0.576 0.024,0.582 0.054,0.569 0.078,0.556 0.084,0.540 0.060,0.547 0.102,0.534 0.127,0.518 0.133,0.505 0.120,0.514 0.145,0.511 0.169,0.489 0.211,0.476 0.205,0.476 0.241,0.463 0.265,0.447 0.271,0.457 0.295,0.453 0.325,0.444 0.343,0.431 0.337,0.444 0.367,0.444 0.404,0.428 0.422,0.444 0.446,0.444 0.470,0.428 0.482,0.444 0.506,0.441 0.524,0.431 0.524,0.447 0.548,0.447 0.560,0.434 0.578,0.450 0.602,0.441 0.620,0.457 0.645,0.450 0.663,0.460 0.675,0.453 0.699,0.460 0.705,0.457 0.729,0.463 0.741,0.457 0.753,0.460 0.783,0.441 0.819,0.415 0.825,0.405 0.843,0.367 0.873,0.315 0.886,0.273 0.910,0.193 0.922,0.074 0.958,0.010 0.958,0.000 0.970",
       "ancestroCientifico": "",
@@ -4031,7 +4031,7 @@
       "notasComportamiento": "Realizaba migraciones estacionales en manadas por el interior australiano hasta su extinción hace unos 44.000 años.",
       "tipoSilueta": "URSIDO",
       "ancestroCientifico": "",
-      "imagenPortada": "",
+      "imagenPortada": "diprotodon_optatum_portada.webp",
       "galeria": [],
       "ubicaciones": [
         {
@@ -4066,7 +4066,7 @@
       "notasComportamiento": "Se desplazaba en grupos costeros alimentándose de peces y moluscos, mientras sus crías eran presa frecuente de Basilosaurus.",
       "tipoSilueta": "CETACEO",
       "ancestroCientifico": "",
-      "imagenPortada": "",
+      "imagenPortada": "dorudon_atrox_portada.webp",
       "galeria": [],
       "ubicaciones": [
         {
@@ -4101,7 +4101,7 @@
       "notasComportamiento": "Detecta carroña a más de 4 kilómetros de distancia y caza ciervos o jabalíes mediante emboscadas rápidas seguidas de rastreo persistente.",
       "tipoSilueta": "LAGARTO",
       "ancestroCientifico": "",
-      "imagenPortada": "",
+      "imagenPortada": "varanus_komodoensis_portada.webp",
       "galeria": [],
       "ubicaciones": [
         {
@@ -4142,7 +4142,7 @@
       "notasComportamiento": "Semiterrestre y muy social; forma grupos liderados por un macho dominante que busca frutos caídos, raíces e invertebrados en el suelo selvático.",
       "tipoSilueta": "URSIDO",
       "ancestroCientifico": "",
-      "imagenPortada": "",
+      "imagenPortada": "mandrillus_leucophaeus_portada.webp",
       "galeria": [],
       "ubicaciones": [
         {
@@ -4177,7 +4177,7 @@
       "notasComportamiento": "Pasta lentamente praderas marinas durante horas formando grandes agregaciones invernales en la reserva de Marawah.",
       "tipoSilueta": "CETACEO",
       "ancestroCientifico": "",
-      "imagenPortada": "",
+      "imagenPortada": "dugong_dugon_portada.webp",
       "galeria": [],
       "ubicaciones": [
         {
@@ -4212,7 +4212,7 @@
       "notasComportamiento": "Nocturno y extremadamente esquivo; se refugia entre raíces tabulares de árboles gigantes y se alimenta de frutos caídos y brotes.",
       "tipoSilueta": "CANIDO",
       "ancestroCientifico": "",
-      "imagenPortada": "",
+      "imagenPortada": "cephalophus_jentinki_portada.webp",
       "galeria": [],
       "ubicaciones": [
         {
@@ -4245,7 +4245,7 @@
       "cubiertaCorporal": "Placas óseas articuladas en cabeza y tórax; piel desnuda posterior",
       "descripcionFisica": "Superdepredador acorazado sin dientes verdaderos; poseía dos pares de cuchillas óseas autoafilables capaces de generar una de las mordeduras más potentes entre los vertebrados.",
       "notasComportamiento": "Podía abrir la mandíbula en 20 milisegundos generando succión para atraer presas cercanas.",
-      "imagenPortada": "",
+      "imagenPortada": "dunkleosteus_terrelli_portada.webp",
       "tipoSilueta": "PLACODERMO",
       "siluetaPersonalizada": "V1:1.799|0.990 0.065,1.000 0.071,0.967 0.107,0.924 0.189,0.888 0.290,0.865 0.379,0.862 0.467,0.875 0.527,0.885 0.598,0.885 0.639,0.888 0.645,0.885 0.669,0.865 0.639,0.786 0.473,0.757 0.444,0.724 0.444,0.697 0.462,0.668 0.497,0.668 0.509,0.674 0.527,0.691 0.556,0.688 0.568,0.658 0.586,0.645 0.586,0.618 0.568,0.599 0.568,0.576 0.598,0.559 0.609,0.543 0.645,0.543 0.675,0.556 0.704,0.553 0.728,0.513 0.728,0.500 0.716,0.490 0.716,0.474 0.698,0.454 0.692,0.421 0.716,0.382 0.734,0.368 0.734,0.352 0.746,0.273 0.751,0.266 0.763,0.270 0.822,0.286 0.911,0.303 0.964,0.306 0.982,0.303 1.000,0.289 1.000,0.260 0.976,0.207 0.888,0.184 0.822,0.168 0.746,0.158 0.722,0.109 0.698,0.076 0.692,0.072 0.686,0.026 0.680,0.010 0.627,0.010 0.604,0.013 0.598,0.020 0.609,0.026 0.609,0.039 0.598,0.049 0.598,0.059 0.592,0.072 0.568,0.053 0.527,0.033 0.527,0.023 0.515,0.013 0.527,0.010 0.544,0.003 0.544,0.003 0.515,0.000 0.509,0.003 0.450,0.036 0.391,0.099 0.337,0.145 0.314,0.164 0.314,0.184 0.302,0.217 0.272,0.243 0.237,0.270 0.219,0.299 0.213,0.349 0.183,0.431 0.183,0.520 0.024,0.543 0.000,0.556 0.006,0.556 0.030,0.559 0.036,0.559 0.118,0.566 0.154,0.599 0.219,0.638 0.254,0.664 0.266,0.674 0.296,0.740 0.325,0.763 0.325,0.786 0.308,0.842 0.207,0.901 0.124,0.964 0.071",
       "ancestroCientifico": "",
@@ -4296,7 +4296,7 @@
       "notasComportamiento": "Trituraba helechos y vegetación fibrosa con placas dentales especializadas en el paladar y la mandíbula.",
       "tipoSilueta": "SINAPSIDO_VELA",
       "ancestroCientifico": "",
-      "imagenPortada": "",
+      "imagenPortada": "edaphosaurus_pogonias_portada.webp",
       "galeria": [],
       "ubicaciones": [
         {
@@ -4331,7 +4331,7 @@
       "notasComportamiento": "A pesar de acercarse a la tonelada de peso, puede saltar vallas de más de 1.5 metros y dobla ramas altas con sus cuernos para comer hojas.",
       "tipoSilueta": "CANIDO",
       "ancestroCientifico": "",
-      "imagenPortada": "",
+      "imagenPortada": "taurotragus_derbianus_derbianus_portada.webp",
       "galeria": [],
       "ubicaciones": [
         {
@@ -4366,7 +4366,7 @@
       "notasComportamiento": "Es el gran jardinero de la selva centroafricana: decenas de especies de árboles gigantes dependen de él para dispersar y germinar sus semillas.",
       "tipoSilueta": "PROBOSCIDEO",
       "ancestroCientifico": "",
-      "imagenPortada": "",
+      "imagenPortada": "loxodonta_cyclotis_portada.webp",
       "galeria": [],
       "ubicaciones": [
         {
@@ -4401,7 +4401,7 @@
       "notasComportamiento": "Ingeniero de ecosistemas con memoria excepcional y estructura social matriarcal; se comunica a kilómetros mediante infrasonidos sísmicos.",
       "tipoSilueta": "PROBOSCIDEO",
       "ancestroCientifico": "",
-      "imagenPortada": "",
+      "imagenPortada": "loxodonta_africana_portada.webp",
       "galeria": [],
       "ubicaciones": [
         {
@@ -4448,7 +4448,7 @@
       "notasComportamiento": "Durante la estación seca protagoniza 'The Gathering' en Minneriya, la mayor concentración de elefantes asiáticos del planeta (más de 300 juntos).",
       "tipoSilueta": "PROBOSCIDEO",
       "ancestroCientifico": "",
-      "imagenPortada": "",
+      "imagenPortada": "elephas_maximus_maximus_portada.webp",
       "galeria": [],
       "ubicaciones": [
         {
@@ -4483,7 +4483,7 @@
       "notasComportamiento": "Campeón de buceo: desciende habitualmente a más de 1,500 metros de profundidad y puede contener la respiración hasta dos horas cazando calamares.",
       "tipoSilueta": "CETACEO",
       "ancestroCientifico": "",
-      "imagenPortada": "",
+      "imagenPortada": "mirounga_leonina_portada.webp",
       "galeria": [],
       "ubicaciones": [
         {
@@ -4518,7 +4518,7 @@
       "notasComportamiento": "Vivía en grandes congregaciones sobre sedimentos con bacterias quimiosintéticas, tolerando niveles muy bajos de oxígeno.",
       "tipoSilueta": "EURIPTERIDO",
       "ancestroCientifico": "",
-      "imagenPortada": "",
+      "imagenPortada": "elrathia_kingii_portada.webp",
       "galeria": [],
       "ubicaciones": [
         {
@@ -4553,7 +4553,7 @@
       "notasComportamiento": "Depredador de emboscada similar ecológicamente a los cocodrilos modernos, engullendo peces y pequeños sinápsidos.",
       "tipoSilueta": "ANFIBIO",
       "ancestroCientifico": "",
-      "imagenPortada": "",
+      "imagenPortada": "eryops_megacephalus_portada.webp",
       "galeria": [],
       "ubicaciones": [
         {
@@ -4588,7 +4588,7 @@
       "notasComportamiento": "Forma grupos familiares estables ('circulus') que defienden ferozmente a su única cría nacida viva —la cual nace ya enorme y se alimenta inicialmente de flora intestinal materna.",
       "tipoSilueta": "LAGARTO",
       "ancestroCientifico": "",
-      "imagenPortada": "",
+      "imagenPortada": "corucia_zebrata_portada.webp",
       "galeria": [],
       "ubicaciones": [
         {
@@ -4658,7 +4658,7 @@
       "notasComportamiento": "Se congregaba en grandes cantidades en aguas someras para mudar su exoesqueleto de forma segura y reproducirse.",
       "tipoSilueta": "EURIPTERIDO",
       "ancestroCientifico": "",
-      "imagenPortada": "",
+      "imagenPortada": "eurypterus_remipes_portada.webp",
       "galeria": [],
       "ubicaciones": [
         {
@@ -4728,7 +4728,7 @@
       "notasComportamiento": "Silencioso y elegante; emerge en los senderos de montaña al atardecer o tras la lluvia ligera para picotear frutos, brotes e insectos.",
       "tipoSilueta": "AVE",
       "ancestroCientifico": "",
-      "imagenPortada": "",
+      "imagenPortada": "syrmaticus_mikado_portada.webp",
       "galeria": [],
       "ubicaciones": [
         {
@@ -4763,7 +4763,7 @@
       "notasComportamiento": "Excava guaridas de parto dentro de montículos de nieve acumulados junto a islas rocosas congeladas del lago Saimaa.",
       "tipoSilueta": "CETACEO",
       "ancestroCientifico": "",
-      "imagenPortada": "",
+      "imagenPortada": "pusa_hispida_saimensis_portada.webp",
       "galeria": [],
       "ubicaciones": [
         {
@@ -4798,7 +4798,7 @@
       "notasComportamiento": "Bucea hasta 200 metros cazando espadines y gobios del Caspio y migra hacia los campos de hielo invernales para parir.",
       "tipoSilueta": "CETACEO",
       "ancestroCientifico": "",
-      "imagenPortada": "",
+      "imagenPortada": "pusa_caspica_portada.webp",
       "galeria": [],
       "ubicaciones": [
         {
@@ -4833,7 +4833,7 @@
       "notasComportamiento": "Cría en cuevas marinas ocultas de la península y bucea para cazar pulpos, langostas y peces costeros.",
       "tipoSilueta": "CETACEO",
       "ancestroCientifico": "",
-      "imagenPortada": "",
+      "imagenPortada": "monachus_monachus_portada.webp",
       "galeria": [],
       "ubicaciones": [
         {
@@ -4868,7 +4868,7 @@
       "notasComportamiento": "Acróbata excepcional con tobillos flexibles que le permiten descender árboles cabeza abajo mientras persigue lémures por el dosel.",
       "tipoSilueta": "FELIDO",
       "ancestroCientifico": "",
-      "imagenPortada": "",
+      "imagenPortada": "cryptoprocta_ferox_portada.webp",
       "galeria": [],
       "ubicaciones": [
         {
@@ -4938,7 +4938,7 @@
       "notasComportamiento": "Nocturno y social; excava extensas madrigueras frescas y puede sobrevivir indefinidamente sin beber agua libre.",
       "tipoSilueta": "CANIDO",
       "ancestroCientifico": "",
-      "imagenPortada": "",
+      "imagenPortada": "vulpes_zerda_portada.webp",
       "galeria": [],
       "ubicaciones": [
         {
@@ -4973,7 +4973,7 @@
       "notasComportamiento": "Activa al amanecer y anochecer para evitar el calor extremo del golfo Pérsico; puede reducir el tamaño de su hígado en sequías extremas para ahorrar agua.",
       "tipoSilueta": "CANIDO",
       "ancestroCientifico": "",
-      "imagenPortada": "",
+      "imagenPortada": "gazella_marica_portada.webp",
       "galeria": [],
       "ubicaciones": [
         {
@@ -5008,7 +5008,7 @@
       "notasComportamiento": "Los machos defienden territorios permanentes sobre crestas rocosas y ejecutan altos saltos rígidos ('stotting') para advertir a los depredadores.",
       "tipoSilueta": "CANIDO",
       "ancestroCientifico": "",
-      "imagenPortada": "",
+      "imagenPortada": "gazella_gazella_portada.webp",
       "galeria": [],
       "ubicaciones": [
         {
@@ -5043,7 +5043,7 @@
       "notasComportamiento": "Se alimenta de brotes de acacia y pastos secos, migrando en manadas según los brotes verdes tras las lluvias costeras.",
       "tipoSilueta": "CANIDO",
       "ancestroCientifico": "",
-      "imagenPortada": "",
+      "imagenPortada": "nanger_soemmerringii_portada.webp",
       "galeria": [],
       "ubicaciones": [
         {
@@ -5078,7 +5078,7 @@
       "notasComportamiento": "Puede pasar toda su vida sin beber agua líquida, obteniendo humedad de hojas de acacia, rocío matinal y frutos del desierto.",
       "tipoSilueta": "CANIDO",
       "ancestroCientifico": "",
-      "imagenPortada": "",
+      "imagenPortada": "gazella_dorcas_portada.webp",
       "galeria": [],
       "ubicaciones": [
         {
@@ -5113,7 +5113,7 @@
       "notasComportamiento": "Durante el celo el cuello del macho se hincha notablemente para emitir bramidos graves; alcanza más de 60 km/h en carrera.",
       "tipoSilueta": "CANIDO",
       "ancestroCientifico": "",
-      "imagenPortada": "",
+      "imagenPortada": "gazella_subgutturosa_portada.webp",
       "galeria": [],
       "ubicaciones": [
         {
@@ -5148,7 +5148,7 @@
       "notasComportamiento": "Diurna y veloz; se solea sobre rocas volcánicas y ante el peligro corre a grietas estrechas donde bloquea la entrada con su cola espinosa.",
       "tipoSilueta": "LAGARTO",
       "ancestroCientifico": "",
-      "imagenPortada": "",
+      "imagenPortada": "ctenosaura_flavidorsalis_portada.webp",
       "galeria": [],
       "ubicaciones": [
         {
@@ -5183,7 +5183,7 @@
       "notasComportamiento": "Usaba su descomunal pico para partir semillas duras, nueces y frutos fibrosos en el Paleógeno.",
       "tipoSilueta": "AVE",
       "ancestroCientifico": "Allosaurus fragilis",
-      "imagenPortada": "",
+      "imagenPortada": "gastornis_parisiensis_portada.webp",
       "galeria": [],
       "ubicaciones": [
         {
@@ -5218,7 +5218,7 @@
       "notasComportamiento": "Cazador crepuscular y nocturno de pequeños roedores y aves forestales.",
       "tipoSilueta": "FELIDO",
       "ancestroCientifico": "Proailurus lemanensis",
-      "imagenPortada": "",
+      "imagenPortada": "felis_silvestris_portada.webp",
       "galeria": [],
       "ubicaciones": [
         {
@@ -5265,7 +5265,7 @@
       "notasComportamiento": "Estrictamente piscívoro e inofensivo para humanos; sus extremidades débiles le impiden levantarse del suelo, por lo que desliza el vientre sobre la arena.",
       "tipoSilueta": "COCODRILO",
       "ancestroCientifico": "",
-      "imagenPortada": "",
+      "imagenPortada": "gavialis_gangeticus_portada.webp",
       "galeria": [],
       "ubicaciones": [
         {
@@ -5300,7 +5300,7 @@
       "notasComportamiento": "Se oculta en cuevas húmedas de roca durante el día y sale a cazar grillos y arañas al caer la noche.",
       "tipoSilueta": "LAGARTO",
       "ancestroCientifico": "",
-      "imagenPortada": "",
+      "imagenPortada": "cyrtodactylus_tiomanensis_portada.webp",
       "galeria": [],
       "ubicaciones": [
         {
@@ -5370,7 +5370,7 @@
       "notasComportamiento": "Nocturno y arborícola; se refugia bajo cortezas de palmeras durante el día y caza insectos al anochecer.",
       "tipoSilueta": "LAGARTO",
       "ancestroCientifico": "",
-      "imagenPortada": "",
+      "imagenPortada": "phyllodactylus_insularis_portada.webp",
       "galeria": [],
       "ubicaciones": [
         {
@@ -5405,7 +5405,7 @@
       "notasComportamiento": "Nocturno y ágil escalador de taludes de loess y rocas calizas, donde caza hormigas y polillas.",
       "tipoSilueta": "LAGARTO",
       "ancestroCientifico": "",
-      "imagenPortada": "",
+      "imagenPortada": "tenuidactylus_bogdanovi_portada.webp",
       "galeria": [],
       "ubicaciones": [
         {
@@ -5440,7 +5440,7 @@
       "notasComportamiento": "Toma el sol sobre rocas verticales al mediodía y se refugia en grietas profundas durante las heladas nocturnas.",
       "tipoSilueta": "LAGARTO",
       "ancestroCientifico": "",
-      "imagenPortada": "",
+      "imagenPortada": "quedenfeldtia_trachyblepharus_portada.webp",
       "galeria": [],
       "ubicaciones": [
         {
@@ -5475,7 +5475,7 @@
       "notasComportamiento": "Nocturno y vocal: emite gruñidos y silbidos sonoros desde lo alto de los árboles, lo que le valió el apodo local de 'diablo en los árboles'.",
       "tipoSilueta": "LAGARTO",
       "ancestroCientifico": "",
-      "imagenPortada": "",
+      "imagenPortada": "rhacodactylus_leachianus_portada.webp",
       "galeria": [],
       "ubicaciones": [
         {
@@ -5545,7 +5545,7 @@
       "notasComportamiento": "Forma bandadas espectaculares de hasta 1,000 individuos que duermen colgados en repisas de acantilados y se comunican con un repertorio vocal complejísimo.",
       "tipoSilueta": "URSIDO",
       "ancestroCientifico": "",
-      "imagenPortada": "",
+      "imagenPortada": "theropithecus_gelada_portada.webp",
       "galeria": [],
       "ubicaciones": [
         {
@@ -5580,7 +5580,7 @@
       "notasComportamiento": "Rara vez bebe agua porque obtiene toda la humedad de hojas tiernas, flores y brotes que alcanza a más de dos metros de altura.",
       "tipoSilueta": "CANIDO",
       "ancestroCientifico": "",
-      "imagenPortada": "",
+      "imagenPortada": "litocranius_walleri_portada.webp",
       "galeria": [],
       "ubicaciones": [
         {
@@ -5615,7 +5615,7 @@
       "notasComportamiento": "Se desplaza por braquiación lanzándose a más de 10 metros entre ramas y canta elaborados dúos matutinos en pareja para delimitar su territorio.",
       "tipoSilueta": "URSIDO",
       "ancestroCientifico": "",
-      "imagenPortada": "",
+      "imagenPortada": "nomascus_leucogenys_portada.webp",
       "galeria": [],
       "ubicaciones": [
         {
@@ -5650,7 +5650,7 @@
       "notasComportamiento": "Pastaba gramíneas lentamente confiando en su coraza impenetrable para resistir ataques de tigres dientes de sable.",
       "tipoSilueta": "URSIDO",
       "ancestroCientifico": "",
-      "imagenPortada": "",
+      "imagenPortada": "glyptodon_clavipes_portada.webp",
       "galeria": [],
       "ubicaciones": [
         {
@@ -5720,7 +5720,7 @@
       "notasComportamiento": "Emite un silbido agudo cuando detecta peligro y salta con seguridad por cornisas estrechas cubiertas de hielo.",
       "tipoSilueta": "CANIDO",
       "ancestroCientifico": "",
-      "imagenPortada": "",
+      "imagenPortada": "naemorhedus_caudatus_portada.webp",
       "galeria": [],
       "ubicaciones": [
         {
@@ -5755,7 +5755,7 @@
       "notasComportamiento": "Vive en grupos familiares estables guiados por un espalda plateada y se alimenta de tallos, ortigas gigantes y brotes de bambú.",
       "tipoSilueta": "URSIDO",
       "ancestroCientifico": "",
-      "imagenPortada": "",
+      "imagenPortada": "gorilla_beringei_beringei_portada.webp",
       "galeria": [],
       "ubicaciones": [
         {
@@ -5790,7 +5790,7 @@
       "notasComportamiento": "Muy cauteloso ante humanos; se refugia en cumbres escarpadas de Camerún occidental y se ha observado lanzando ramas para disuadir intrusos.",
       "tipoSilueta": "URSIDO",
       "ancestroCientifico": "",
-      "imagenPortada": "",
+      "imagenPortada": "gorilla_gorilla_diehli_portada.webp",
       "galeria": [],
       "ubicaciones": [
         {
@@ -5825,7 +5825,7 @@
       "notasComportamiento": "Utiliza varas para medir la profundidad del agua al cruzar pantanos y construye nuevos nidos de ramas cada noche.",
       "tipoSilueta": "URSIDO",
       "ancestroCientifico": "",
-      "imagenPortada": "",
+      "imagenPortada": "gorilla_gorilla_gorilla_portada.webp",
       "galeria": [],
       "ubicaciones": [
         {
@@ -5860,7 +5860,7 @@
       "notasComportamiento": "Realiza elaboradas danzas nupciales con saltos, reverencias y trompeteos inflando su bolsa gular roja.",
       "tipoSilueta": "AVE",
       "ancestroCientifico": "",
-      "imagenPortada": "",
+      "imagenPortada": "balearica_regulorum_portada.webp",
       "galeria": [],
       "ubicaciones": [
         {
@@ -5895,7 +5895,7 @@
       "notasComportamiento": "Al llegar al valle de Phobjikha da tres vueltas en círculo sobre el monasterio de Gangtey, tradición celebrada anualmente en un festival nacional.",
       "tipoSilueta": "AVE",
       "ancestroCientifico": "",
-      "imagenPortada": "",
+      "imagenPortada": "grus_nigricollis_portada.webp",
       "galeria": [],
       "ubicaciones": [
         {
@@ -5930,7 +5930,7 @@
       "notasComportamiento": "Forma parejas de por vida que ejecutan sincronizadas danzas nupciales sobre la nieve lanzando ramitas al aire.",
       "tipoSilueta": "AVE",
       "ancestroCientifico": "",
-      "imagenPortada": "",
+      "imagenPortada": "grus_japonensis_portada.webp",
       "galeria": [],
       "ubicaciones": [
         {
@@ -5965,7 +5965,7 @@
       "notasComportamiento": "Vuela en parejas monógamas de por vida y bandadas ruidosas; visita barrancos de arcilla (colpas) para neutralizar toxinas de semillas silvestres.",
       "tipoSilueta": "AVE",
       "ancestroCientifico": "Allosaurus fragilis",
-      "imagenPortada": "",
+      "imagenPortada": "ara_macao_portada.webp",
       "galeria": [],
       "ubicaciones": [
         {
@@ -6030,7 +6030,7 @@
       "notasComportamiento": "Depende de los árboles de caraibeira (Tabebuia aurea) tanto para anidar como para alimentarse de sus semillas.",
       "tipoSilueta": "AVE",
       "ancestroCientifico": "Allosaurus fragilis",
-      "imagenPortada": "",
+      "imagenPortada": "cyanopsitta_spixii_portada.webp",
       "galeria": [],
       "ubicaciones": [
         {
@@ -6065,7 +6065,7 @@
       "notasComportamiento": "Caza de día mediante persecuciones explosivas a alta velocidad en campo abierto.",
       "tipoSilueta": "FELIDO",
       "ancestroCientifico": "Proailurus lemanensis",
-      "imagenPortada": "",
+      "imagenPortada": "acinonyx_jubatus_portada.webp",
       "galeria": [],
       "ubicaciones": [
         {
@@ -6112,7 +6112,7 @@
       "notasComportamiento": "Diurno y sociable; toma el sol aplastado contra las rocas calientes y silba para avisar a su colonia si se acerca una rapaz.",
       "tipoSilueta": "CANIDO",
       "ancestroCientifico": "",
-      "imagenPortada": "",
+      "imagenPortada": "ctenodactylus_gundi_portada.webp",
       "galeria": [],
       "ubicaciones": [
         {
@@ -6147,7 +6147,7 @@
       "notasComportamiento": "Navega en total oscuridad dentro de las cavernas mediante clics audibles de ecolocalización y vuela decenas de kilómetros de noche para recolectar frutos de palmas.",
       "tipoSilueta": "AVE",
       "ancestroCientifico": "Allosaurus fragilis",
-      "imagenPortada": "",
+      "imagenPortada": "steatornis_caripensis_portada.webp",
       "galeria": [],
       "ubicaciones": [
         {
@@ -6206,7 +6206,7 @@
       "notasComportamiento": "Superdepredador marino que emboscaba tortugas gigantes, peces óseos y otros reptiles marinos en los mares someros de Europa occidental.",
       "tipoSilueta": "REPTIL_MARINO",
       "ancestroCientifico": "",
-      "imagenPortada": "",
+      "imagenPortada": "hainosaurus_bernardi_portada.webp",
       "galeria": [],
       "ubicaciones": [
         {
@@ -6241,7 +6241,7 @@
       "notasComportamiento": "Caminaba erguido como una jirafa con alas cazando dinosaurios enanos con su descomunal pico de tres metros.",
       "tipoSilueta": "PTEROSAURIO",
       "ancestroCientifico": "",
-      "imagenPortada": "",
+      "imagenPortada": "hatzegopteryx_thambema_portada.webp",
       "galeria": [],
       "ubicaciones": [
         {
@@ -6317,7 +6317,7 @@
       "notasComportamiento": "Cazaba rincosaurios y sinápsidos en el célebre Valle de la Luna argentino durante el amanecer de la era de los dinosaurios.",
       "tipoSilueta": "TEROPODO",
       "ancestroCientifico": "",
-      "imagenPortada": "",
+      "imagenPortada": "herrerasaurus_ischigualastensis_portada.webp",
       "galeria": [],
       "ubicaciones": [
         {
@@ -6352,7 +6352,7 @@
       "notasComportamiento": "Nocturna; eriza su crin dorsal para parecer casi un 40% más grande cuando se siente amenazada y tritura huesos grandes con sus potentes mandíbulas.",
       "tipoSilueta": "CANIDO",
       "ancestroCientifico": "",
-      "imagenPortada": "",
+      "imagenPortada": "hyaena_hyaena_portada.webp",
       "galeria": [],
       "ubicaciones": [
         {
@@ -6387,7 +6387,7 @@
       "notasComportamiento": "Durante el día descansa en lagunas de agua dulce y al bajar la marea cruza canales salados hacia las playas para pastar.",
       "tipoSilueta": "CERATOPSIDO",
       "ancestroCientifico": "",
-      "imagenPortada": "",
+      "imagenPortada": "hippopotamus_amphibius_portada.webp",
       "galeria": [],
       "ubicaciones": [
         {
@@ -6422,7 +6422,7 @@
       "notasComportamiento": "Solitario, nocturno y mucho más terrestre que su pariente grande; recorre túneles excavados en la vegetación selvática comiendo helechos y frutos.",
       "tipoSilueta": "CERATOPSIDO",
       "ancestroCientifico": "",
-      "imagenPortada": "",
+      "imagenPortada": "choeropsis_liberiensis_portada.webp",
       "galeria": [],
       "ubicaciones": [
         {
@@ -6457,7 +6457,7 @@
       "notasComportamiento": "Se desplaza en pequeños rebaños liderados por una hembra y puede sobrevivir largos periodos sin beber agua directa.",
       "tipoSilueta": "CANIDO",
       "ancestroCientifico": "",
-      "imagenPortada": "",
+      "imagenPortada": "beatragus_hunteri_portada.webp",
       "galeria": [],
       "ubicaciones": [
         {
@@ -6492,7 +6492,7 @@
       "notasComportamiento": "Herbívoro cuadrúpedo de patas relativamente largas para un nodosaurio, que ramoneaba helechos y arbustos bajos.",
       "tipoSilueta": "CERATOPSIDO",
       "ancestroCientifico": "",
-      "imagenPortada": "",
+      "imagenPortada": "hungarosaurus_tormai_portada.webp",
       "galeria": [],
       "ubicaciones": [
         {
@@ -6527,7 +6527,7 @@
       "notasComportamiento": "Nadaba cerca del lecho marino filtrando y atrapando pequeñas presas con sus apéndices frontales espinosos.",
       "tipoSilueta": "RADIODONTO",
       "ancestroCientifico": "",
-      "imagenPortada": "",
+      "imagenPortada": "hurdia_victoria_portada.webp",
       "galeria": [],
       "ubicaciones": [
         {
@@ -6562,7 +6562,7 @@
       "notasComportamiento": "Sus fósiles aparecen dentro de troncos huecos de árboles fósiles donde se refugiaba para cazar milpiés e insectos.",
       "tipoSilueta": "LAGARTO",
       "ancestroCientifico": "",
-      "imagenPortada": "",
+      "imagenPortada": "hylonomus_lyelli_portada.webp",
       "galeria": [],
       "ubicaciones": [
         {
@@ -6597,7 +6597,7 @@
       "notasComportamiento": "Solitario y nocturno en libertad; excava madrigueras de hasta dos metros de profundidad donde almacena kilos de semillas transportadas en sus mejillas.",
       "tipoSilueta": "CANIDO",
       "ancestroCientifico": "",
-      "imagenPortada": "",
+      "imagenPortada": "mesocricetus_auratus_portada.webp",
       "galeria": [],
       "ubicaciones": [
         {
@@ -6632,7 +6632,7 @@
       "notasComportamiento": "Sondea suelos áridos con su largo pico curvo buscando escorpiones, escarabajos y lagartijas; anida en colonias sobre cornisas rocosas.",
       "tipoSilueta": "AVE",
       "ancestroCientifico": "",
-      "imagenPortada": "",
+      "imagenPortada": "geronticus_eremita_portada.webp",
       "galeria": [],
       "ubicaciones": [
         {
@@ -6667,7 +6667,7 @@
       "notasComportamiento": "Sondea el barro de las charcas estacionales en busca de ranas, anguilas y crustáceos; emite un llamado resonante que se oye a kilómetros al amanecer.",
       "tipoSilueta": "AVE",
       "ancestroCientifico": "",
-      "imagenPortada": "",
+      "imagenPortada": "thaumatibis_gigantea_portada.webp",
       "galeria": [],
       "ubicaciones": [
         {
@@ -6702,7 +6702,7 @@
       "notasComportamiento": "Se impulsaba por las orillas fangosas mediante movimientos simétricos de sus extremidades delanteras, de forma similar a una foca actual.",
       "tipoSilueta": "ANFIBIO",
       "ancestroCientifico": "Acanthostega gunnari",
-      "imagenPortada": "",
+      "imagenPortada": "ichthyostega_stensioei_portada.webp",
       "galeria": [],
       "ubicaciones": [
         {
@@ -6737,7 +6737,7 @@
       "notasComportamiento": "Arborícola y pacífica; cambia rápidamente su color verde brillante a casi negro cuando se alarma o enfrenta a un rival.",
       "tipoSilueta": "LAGARTO",
       "ancestroCientifico": "",
-      "imagenPortada": "",
+      "imagenPortada": "brachylophus_vitiensis_portada.webp",
       "galeria": [],
       "ubicaciones": [
         {
@@ -6772,7 +6772,7 @@
       "notasComportamiento": "Dispersora clave de semillas en los cayos; excava madrigueras en arena caliza y a menudo utiliza termiteros activos para incubar sus huevos.",
       "tipoSilueta": "LAGARTO",
       "ancestroCientifico": "",
-      "imagenPortada": "",
+      "imagenPortada": "cyclura_cychlura_portada.webp",
       "galeria": [],
       "ubicaciones": [
         {
@@ -6813,7 +6813,7 @@
       "notasComportamiento": "Se alimenta de hojas, frutos y flores del bosque seco kárstico; hoy se recupera gracias a un exitoso programa de cría asistida y control de mangostas.",
       "tipoSilueta": "LAGARTO",
       "ancestroCientifico": "",
-      "imagenPortada": "",
+      "imagenPortada": "cyclura_collei_portada.webp",
       "galeria": [],
       "ubicaciones": [
         {
@@ -6848,7 +6848,7 @@
       "notasComportamiento": "Se sumerge en aguas frías hasta 20 metros de profundidad para pastar algas marinas y luego se calienta al sol sobre la lava negra.",
       "tipoSilueta": "LAGARTO",
       "ancestroCientifico": "",
-      "imagenPortada": "",
+      "imagenPortada": "amblyrhynchus_cristatus_portada.webp",
       "galeria": [],
       "ubicaciones": [
         {
@@ -6883,7 +6883,7 @@
       "notasComportamiento": "Las hembras abandonan el manglar en época reproductiva para migrar a las playas de arena y excavar nidos profundos lejos de la marea alta.",
       "tipoSilueta": "LAGARTO",
       "ancestroCientifico": "",
-      "imagenPortada": "",
+      "imagenPortada": "ctenosaura_bakeri_portada.webp",
       "galeria": [],
       "ubicaciones": [
         {
@@ -6918,7 +6918,7 @@
       "notasComportamiento": "Excelente trepadora y nadadora que se asolea en ramas sobre ríos; ante el peligro puede lanzarse al agua desde gran altura para escapar.",
       "tipoSilueta": "LAGARTO",
       "ancestroCientifico": "",
-      "imagenPortada": "",
+      "imagenPortada": "iguana_iguana_portada.webp",
       "galeria": [],
       "ubicaciones": [
         {
@@ -6983,7 +6983,7 @@
       "notasComportamiento": "Vivía en manadas que ramoneaban vegetación dura gracias a sus baterías dentales masticadoras y se defendía con sus púas del pulgar.",
       "tipoSilueta": "SAUROPODO",
       "ancestroCientifico": "",
-      "imagenPortada": "",
+      "imagenPortada": "iguanodon_bernissartensis_portada.webp",
       "galeria": [],
       "ubicaciones": [
         {
@@ -7018,7 +7018,7 @@
       "notasComportamiento": "Cazaba pareiasaurios acorazados y dicinodontes hasta sucumbir en la gran extinción masiva del Pérmico-Triásico.",
       "tipoSilueta": "FELIDO_SABLE",
       "ancestroCientifico": "",
-      "imagenPortada": "",
+      "imagenPortada": "inostrancevia_alexandri_portada.webp",
       "galeria": [],
       "ubicaciones": [
         {
@@ -7053,7 +7053,7 @@
       "notasComportamiento": "Excelente nadador y depredador solitario; perfora el cráneo o caparazón de sus presas en lugar de asfixiarlas.",
       "tipoSilueta": "FELIDO",
       "ancestroCientifico": "Proailurus lemanensis",
-      "imagenPortada": "",
+      "imagenPortada": "panthera_onca_portada.webp",
       "galeria": [],
       "ubicaciones": [
         {
@@ -7106,7 +7106,7 @@
       "notasComportamiento": "Estrictamente nocturno; sella la entrada de su madriguera con arena durante el día para mantener el interior fresco y húmedo.",
       "tipoSilueta": "CANIDO",
       "ancestroCientifico": "",
-      "imagenPortada": "",
+      "imagenPortada": "jaculus_jaculus_portada.webp",
       "galeria": [],
       "ubicaciones": [
         {
@@ -7141,7 +7141,7 @@
       "notasComportamiento": "Ramonea acacias y árboles de mopane con su lengua prensil oscura de casi medio metro sin salir nunca de los límites naturales del valle.",
       "tipoSilueta": "SAUROPODO",
       "ancestroCientifico": "",
-      "imagenPortada": "",
+      "imagenPortada": "giraffa_tippelskirchi_thornicrofti_portada.webp",
       "galeria": [],
       "ubicaciones": [
         {
@@ -7176,7 +7176,7 @@
       "notasComportamiento": "Estudios biomecánicos indican una mordida comparable a la de un tigre; probablemente usaba sus grandes incisivos para defenderse de aves del terror y excavar raíces.",
       "tipoSilueta": "URSIDO",
       "ancestroCientifico": "",
-      "imagenPortada": "",
+      "imagenPortada": "josephoartigasia_monesi_portada.webp",
       "galeria": [],
       "ubicaciones": [
         {
@@ -7211,7 +7211,7 @@
       "notasComportamiento": "Estrictamente nocturna y social; se refugia en oquedades kársticas durante el día y se alimenta de cortezas, hojas y brotes salinos.",
       "tipoSilueta": "CANIDO",
       "ancestroCientifico": "",
-      "imagenPortada": "",
+      "imagenPortada": "geocapromys_ingrahami_portada.webp",
       "galeria": [],
       "ubicaciones": [
         {
@@ -7246,7 +7246,7 @@
       "notasComportamiento": "Conocido como 'el fantasma del bosque'; emite ladridos potentes al amanecer y despliega sus alas barradas para asustar depredadores o cortejar.",
       "tipoSilueta": "AVE",
       "ancestroCientifico": "",
-      "imagenPortada": "",
+      "imagenPortada": "rhynochetos_jubatus_portada.webp",
       "galeria": [],
       "ubicaciones": [
         {
@@ -7281,7 +7281,7 @@
       "notasComportamiento": "Solo se reproduce en los años en que fructifica el árbol rimu; los machos excavan cuencos acústicos y emiten retumbos graves que se oyen a 5 km.",
       "tipoSilueta": "AVE",
       "ancestroCientifico": "",
-      "imagenPortada": "",
+      "imagenPortada": "strigops_habroptilus_portada.webp",
       "galeria": [],
       "ubicaciones": [
         {
@@ -7316,7 +7316,7 @@
       "notasComportamiento": "Pez anual: los adultos mueren cuando la charca se seca, pero sus huevos enterrados en el barro resisten meses en diapausa hasta la siguiente lluvia.",
       "tipoSilueta": "PLACODERMO",
       "ancestroCientifico": "",
-      "imagenPortada": "",
+      "imagenPortada": "nothobranchius_rachovii_portada.webp",
       "galeria": [],
       "ubicaciones": [
         {
@@ -7351,7 +7351,7 @@
       "notasComportamiento": "Vive en grupos sociales de hasta 35 individuos alimentándose de brotes, flores, cortezas e insectos.",
       "tipoSilueta": "CANIDO",
       "ancestroCientifico": "",
-      "imagenPortada": "",
+      "imagenPortada": "rungwecebus_kipunji_portada.webp",
       "galeria": [],
       "ubicaciones": [
         {
@@ -7386,7 +7386,7 @@
       "notasComportamiento": "Nocturno y territorial; olfatea lombrices y larvas bajo el suelo húmedo y el macho se encarga por completo de incubar el gigantesco huevo durante 80 días.",
       "tipoSilueta": "AVE",
       "ancestroCientifico": "",
-      "imagenPortada": "",
+      "imagenPortada": "apteryx_mantelli_portada.webp",
       "galeria": [],
       "ubicaciones": [
         {
@@ -7421,7 +7421,7 @@
       "notasComportamiento": "Esquiva y ágil; descansa en repisas inaccesibles durante las horas calurosas y baja al atardecer a ramonear arbustos aromáticos.",
       "tipoSilueta": "CANIDO",
       "ancestroCientifico": "",
-      "imagenPortada": "",
+      "imagenPortada": "capra_aegagrus_cretica_portada.webp",
       "galeria": [],
       "ubicaciones": [
         {
@@ -7456,7 +7456,7 @@
       "notasComportamiento": "Forma manadas fluidas que recorren grandes distancias entre manantiales salobres y pastos estacionales en los bordes del desierto de Karakum.",
       "tipoSilueta": "CANIDO",
       "ancestroCientifico": "",
-      "imagenPortada": "",
+      "imagenPortada": "equus_hemionus_kulan_portada.webp",
       "galeria": [],
       "ubicaciones": [
         {
@@ -7491,7 +7491,7 @@
       "notasComportamiento": "Se alimenta de insectos costeros y néctar floral; su pequeño tamaño poblacional la convierte en prioridad absoluta de conservación en Italia.",
       "tipoSilueta": "LAGARTO",
       "ancestroCientifico": "",
-      "imagenPortada": "",
+      "imagenPortada": "podarcis_raffonei_portada.webp",
       "galeria": [],
       "ubicaciones": [
         {
@@ -7526,7 +7526,7 @@
       "notasComportamiento": "Diurna y veloz; caza saltamontes, arañas y escarabajos entre piedras calizas calentadas por el sol.",
       "tipoSilueta": "LAGARTO",
       "ancestroCientifico": "",
-      "imagenPortada": "",
+      "imagenPortada": "podarcis_erhardii_portada.webp",
       "galeria": [],
       "ubicaciones": [
         {
@@ -7561,7 +7561,7 @@
       "notasComportamiento": "Activa gran parte del año gracias al clima suave del Egeo; se alimenta de escarabajos, hormigas y frutos silvestres.",
       "tipoSilueta": "LAGARTO",
       "ancestroCientifico": "",
-      "imagenPortada": "",
+      "imagenPortada": "podarcis_milensis_portada.webp",
       "galeria": [],
       "ubicaciones": [
         {
@@ -7596,7 +7596,7 @@
       "notasComportamiento": "Se solea brevemente sobre rocas blancas y se refugia en grietas frescas cuando arrecia el calor mediterráneo.",
       "tipoSilueta": "LAGARTO",
       "ancestroCientifico": "",
-      "imagenPortada": "",
+      "imagenPortada": "dinarolacerta_mosorensis_portada.webp",
       "galeria": [],
       "ubicaciones": [
         {
@@ -7631,7 +7631,7 @@
       "notasComportamiento": "Adaptada a inviernos largos con nieve; aprovecha intensamente los meses cálidos para alimentarse y reproducirse entre grietas rocosas.",
       "tipoSilueta": "LAGARTO",
       "ancestroCientifico": "",
-      "imagenPortada": "",
+      "imagenPortada": "dinarolacerta_montenegrina_portada.webp",
       "galeria": [],
       "ubicaciones": [
         {
@@ -7666,7 +7666,7 @@
       "notasComportamiento": "Los machos de vientre naranja son más grandes y territoriales, defendiendo rocas soleadas frente a competidores.",
       "tipoSilueta": "LAGARTO",
       "ancestroCientifico": "",
-      "imagenPortada": "",
+      "imagenPortada": "podarcis_melisellensis_portada.webp",
       "galeria": [],
       "ubicaciones": [
         {
@@ -7736,7 +7736,7 @@
       "notasComportamiento": "Oscurece su piel por la mañana para absorber calor solar más rápido y se aclara al mediodía para reflejar la radiación; excava madrigueras de hasta 4 metros.",
       "tipoSilueta": "LAGARTO",
       "ancestroCientifico": "",
-      "imagenPortada": "",
+      "imagenPortada": "uromastyx_aegyptia_portada.webp",
       "galeria": [],
       "ubicaciones": [
         {
@@ -7806,7 +7806,7 @@
       "notasComportamiento": "Pasa la mayor parte del año bajo tierra durante la estación seca y emerge con las lluvias para buscar huevos de aves, reptiles y pequeños roedores.",
       "tipoSilueta": "LAGARTO",
       "ancestroCientifico": "",
-      "imagenPortada": "",
+      "imagenPortada": "heloderma_charlesbogerti_portada.webp",
       "galeria": [],
       "ubicaciones": [
         {
@@ -7841,7 +7841,7 @@
       "notasComportamiento": "Consume plantas crasas, frutos e insectos; hoy sobrevive gracias a un centro de recuperación insular.",
       "tipoSilueta": "LAGARTO",
       "ancestroCientifico": "",
-      "imagenPortada": "",
+      "imagenPortada": "gallotia_simonyi_portada.webp",
       "galeria": [],
       "ubicaciones": [
         {
@@ -7876,7 +7876,7 @@
       "notasComportamiento": "Vivíparo para proteger a sus crías de las heladas; vive en grietas estrechas de basalto donde se solea en los días despejados.",
       "tipoSilueta": "LAGARTO",
       "ancestroCientifico": "",
-      "imagenPortada": "",
+      "imagenPortada": "pseudocordylus_langi_portada.webp",
       "galeria": [],
       "ubicaciones": [
         {
@@ -7911,7 +7911,7 @@
       "notasComportamiento": "Duerme en cuevas y repisas de paredes calizas verticales inaccesibles y salta con agilidad extrema por filos de roca cortante.",
       "tipoSilueta": "URSIDO",
       "ancestroCientifico": "",
-      "imagenPortada": "",
+      "imagenPortada": "trachypithecus_delacouri_portada.webp",
       "galeria": [],
       "ubicaciones": [
         {
@@ -7946,7 +7946,7 @@
       "notasComportamiento": "Los fósiles hallados juntos en La Grita demuestran que vivía en manadas sociales, siendo una de las evidencias más antiguas de comportamiento gregario en dinosaurios ornitisquios.",
       "tipoSilueta": "CERATOPSIDO",
       "ancestroCientifico": "",
-      "imagenPortada": "",
+      "imagenPortada": "laquintasaura_venezuelae_portada.webp",
       "galeria": [],
       "ubicaciones": [
         {
@@ -8016,7 +8016,7 @@
       "notasComportamiento": "El más adaptable de los grandes félidos; hábitos nocturnos y extremadamente sigiloso.",
       "tipoSilueta": "FELIDO",
       "ancestroCientifico": "Proailurus lemanensis",
-      "imagenPortada": "",
+      "imagenPortada": "panthera_pardus_portada.webp",
       "galeria": [],
       "ubicaciones": [
         {
@@ -8063,7 +8063,7 @@
       "notasComportamiento": "Solitario y nocturno; caza íbices de Nubia, damanes roqueros y liebres en cañones escarpados.",
       "tipoSilueta": "FELIDO",
       "ancestroCientifico": "",
-      "imagenPortada": "",
+      "imagenPortada": "panthera_pardus_nimr_portada.webp",
       "galeria": [],
       "ubicaciones": [
         {
@@ -8098,7 +8098,7 @@
       "notasComportamiento": "Capaz de dar saltos de hasta 15 metros entre riscos escarpados persiguiendo íbices y barales.",
       "tipoSilueta": "FELIDO",
       "ancestroCientifico": "Proailurus lemanensis",
-      "imagenPortada": "",
+      "imagenPortada": "panthera_uncia_portada.webp",
       "galeria": [],
       "ubicaciones": [
         {
@@ -16464,5 +16464,6 @@
         }
       ]
     }
-  ]
+  ],
+  "actualizadoEn": "2026-12-31"
 }
