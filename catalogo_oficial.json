@@ -1,5 +1,5 @@
 {
-  "version": 3,
+  "version": 4,
   "baseImagenesUrl": "https://raw.githubusercontent.com/MontoyaJose/bestiario-catalogo/main/imagenes/",
   "especies": [
     {
@@ -61,7 +61,7 @@
       "notasComportamiento": "Sus pezuñas anchas y planas actúan como raquetas sobre la arena blanda y detecta lluvias lejanas para migrar hacia brotes efímeros.",
       "tipoSilueta": "CANIDO",
       "ancestroCientifico": "",
-      "imagenPortada": "",
+      "imagenPortada": "addax_nasomaculatus_portada.webp",
       "galeria": [],
       "ubicaciones": [
         {
@@ -96,7 +96,7 @@
       "notasComportamiento": "Recorría la columna de agua atrapando plancton con sus peines frontales finamente ramificados.",
       "tipoSilueta": "RADIODONTO",
       "ancestroCientifico": "",
-      "imagenPortada": "",
+      "imagenPortada": "aegirocassis_benmoulai_portada.webp",
       "galeria": [],
       "ubicaciones": [
         {
@@ -166,7 +166,7 @@
       "notasComportamiento": "Se comunica enrollando y agitando su cola bicolor en señales territoriales y se entierra vibrando el cuerpo en la arena.",
       "tipoSilueta": "LAGARTO",
       "ancestroCientifico": "",
-      "imagenPortada": "",
+      "imagenPortada": "phrynocephalus_strauchi_portada.webp",
       "galeria": [],
       "ubicaciones": [
         {
@@ -199,7 +199,7 @@
       "cubiertaCorporal": "Piel lisa permeable sin escamas con tres pares de branquias externas plumosas",
       "descripcionFisica": "Salamandra permanentemente acuática que conserva rasgos larvarios toda su vida (neotenia), con cabeza ancha, aleta dorsal continua y una extraordinaria capacidad de regeneración celular.",
       "notasComportamiento": "Puede regenerar extremidades completas, médula espinal y tejido cardíaco sin cicatrices; se alimenta por succión rápida de pequeños crustáceos, larvas y peces.",
-      "imagenPortada": "",
+      "imagenPortada": "ambystoma_mexicanum_portada.webp",
       "tipoSilueta": "ANFIBIO",
       "siluetaPersonalizada": "V1:2.539|0.000 0.787,0.004 0.820,0.058 0.809,0.097 0.764,0.133 0.753,0.164 0.708,0.204 0.697,0.239 0.663,0.385 0.573,0.398 0.607,0.341 0.719,0.341 0.775,0.336 0.787,0.350 0.820,0.345 0.865,0.358 0.843,0.372 0.865,0.385 0.820,0.385 0.775,0.447 0.629,0.465 0.629,0.504 0.753,0.513 0.753,0.513 0.719,0.504 0.685,0.509 0.663,0.531 0.663,0.580 0.697,0.655 0.697,0.668 0.730,0.668 0.787,0.659 0.865,0.668 0.899,0.664 0.978,0.677 0.944,0.681 1.000,0.686 1.000,0.690 0.944,0.699 0.910,0.695 0.831,0.699 0.820,0.704 0.708,0.712 0.685,0.761 0.674,0.783 0.742,0.792 0.809,0.814 0.865,0.819 0.820,0.796 0.730,0.796 0.685,0.810 0.652,0.898 0.640,0.938 0.607,0.960 0.607,0.991 0.562,1.000 0.494,0.978 0.438,0.938 0.371,0.894 0.315,0.858 0.292,0.850 0.270,0.850 0.213,0.858 0.157,0.854 0.135,0.823 0.213,0.814 0.213,0.810 0.202,0.814 0.000,0.805 0.000,0.783 0.056,0.783 0.112,0.770 0.157,0.752 0.124,0.748 0.067,0.735 0.056,0.726 0.079,0.721 0.180,0.712 0.202,0.704 0.191,0.668 0.202,0.588 0.157,0.531 0.157,0.527 0.146,0.513 0.157,0.491 0.157,0.487 0.146,0.456 0.146,0.451 0.157,0.367 0.146,0.363 0.157,0.288 0.169,0.261 0.191,0.186 0.281,0.111 0.427,0.004 0.742",
       "ancestroCientifico": "",
@@ -273,7 +273,7 @@
       "notasComportamiento": "Excava complejas madrigueras subterráneas donde bruma durante los inviernos fríos; se alimenta de caracoles, almejas y peces.",
       "tipoSilueta": "COCODRILO",
       "ancestroCientifico": "",
-      "imagenPortada": "",
+      "imagenPortada": "alligator_sinensis_portada.webp",
       "galeria": [],
       "ubicaciones": [
         {
@@ -308,7 +308,7 @@
       "notasComportamiento": "Nadaba velozmente en aguas abiertas alimentándose de medusas, algas marinas y moluscos.",
       "tipoSilueta": "REPTIL_MARINO",
       "ancestroCientifico": "",
-      "imagenPortada": "",
+      "imagenPortada": "allopleuron_hofmanni_portada.webp",
       "galeria": [],
       "ubicaciones": [
         {
@@ -341,7 +341,7 @@
       "cubiertaCorporal": "Piel escamosa con crestas óseas rugosas sobre los ojos",
       "descripcionFisica": "Terópodo carnívoro ágil con cráneo aligerado por grandes fenestras, crestas lacrimales sobre las órbitas, dientes aserrados curvados hacia atrás y brazos fuertes con tres garras.",
       "notasComportamiento": "Depredador principal del Jurásico Superior que cazaba estegosaurios y jóvenes saurópodos.",
-      "imagenPortada": "",
+      "imagenPortada": "allosaurus_fragilis_portada.webp",
       "tipoSilueta": "TEROPODO",
       "siluetaPersonalizada": "V1:2.798|1.000 0.212,1.000 0.240,0.990 0.269,0.979 0.279,0.955 0.279,0.952 0.269,0.921 0.269,0.918 0.279,0.873 0.269,0.835 0.375,0.821 0.394,0.811 0.423,0.804 0.481,0.784 0.538,0.784 0.779,0.777 0.798,0.766 0.798,0.753 0.827,0.749 0.827,0.753 0.798,0.746 0.779,0.746 0.750,0.753 0.731,0.759 0.673,0.759 0.625,0.756 0.615,0.756 0.577,0.749 0.558,0.735 0.558,0.725 0.587,0.725 0.692,0.732 0.721,0.732 0.760,0.729 0.769,0.725 0.760,0.718 0.769,0.718 0.827,0.708 0.808,0.698 0.750,0.701 0.644,0.698 0.635,0.698 0.606,0.691 0.587,0.660 0.587,0.643 0.606,0.625 0.606,0.615 0.635,0.615 0.654,0.608 0.673,0.608 0.692,0.598 0.740,0.598 0.779,0.595 0.788,0.598 0.865,0.608 0.923,0.619 0.952,0.656 0.971,0.663 0.990,0.660 1.000,0.577 1.000,0.574 0.990,0.574 0.942,0.560 0.856,0.560 0.808,0.567 0.769,0.567 0.702,0.560 0.683,0.536 0.740,0.515 0.846,0.519 0.942,0.529 0.971,0.543 0.971,0.553 0.990,0.550 1.000,0.485 1.000,0.481 0.990,0.485 0.981,0.481 0.894,0.488 0.846,0.488 0.769,0.509 0.712,0.519 0.625,0.519 0.596,0.529 0.548,0.509 0.510,0.485 0.490,0.464 0.490,0.443 0.471,0.426 0.471,0.405 0.452,0.375 0.442,0.137 0.260,0.052 0.250,0.048 0.260,0.034 0.260,0.010 0.279,0.003 0.288,0.000 0.279,0.021 0.240,0.031 0.240,0.055 0.212,0.072 0.212,0.076 0.202,0.189 0.202,0.192 0.212,0.227 0.212,0.230 0.221,0.340 0.231,0.344 0.240,0.423 0.231,0.426 0.221,0.447 0.221,0.450 0.212,0.467 0.212,0.471 0.202,0.512 0.183,0.553 0.135,0.567 0.135,0.588 0.115,0.629 0.115,0.632 0.106,0.691 0.115,0.694 0.125,0.722 0.135,0.756 0.173,0.780 0.173,0.825 0.048,0.842 0.019,0.866 0.010,0.869 0.000,0.900 0.010,0.904 0.019,0.914 0.019,0.928 0.000,0.938 0.029,0.942 0.019,0.952 0.019,0.952 0.029,0.993 0.135,1.000 0.163",
       "ancestroCientifico": "",
@@ -386,7 +386,7 @@
       "notasComportamiento": "Depredadora semiacuática de emboscada que caza chigüires, babas, aves y peces; las hembras son mucho más grandes que los machos y paren crías vivas.",
       "tipoSilueta": "SERPIENTE",
       "ancestroCientifico": "",
-      "imagenPortada": "",
+      "imagenPortada": "eunectes_murinus_portada.webp",
       "galeria": [],
       "ubicaciones": [
         {
@@ -486,7 +486,7 @@
       "notasComportamiento": "Sus restos fueron arrastrados al mar poco después de morir, convirtiéndose en el primer gran saurópodo documentado del suroeste africano.",
       "tipoSilueta": "SAUROPODO",
       "ancestroCientifico": "",
-      "imagenPortada": "",
+      "imagenPortada": "angolatitan_adamastor_portada.webp",
       "galeria": [],
       "ubicaciones": [
         {
@@ -589,7 +589,7 @@
       "cubiertaCorporal": "Cutícula quitinosa flexible con lóbulos natatorios laterales",
       "descripcionFisica": "Primer gran superdepredador de los océanos; poseía ojos compuestos pedunculados de gran agudeza visual, dos apéndices frontales segmentados con espinas y una boca circular con placas radiales.",
       "notasComportamiento": "Nadaba ondulando sus lóbulos laterales como una manta raya para capturar trilobites y presas de cuerpo blando.",
-      "imagenPortada": "",
+      "imagenPortada": "anomalocaris_canadensis_portada.webp",
       "tipoSilueta": "RADIODONTO",
       "siluetaPersonalizada": "V1:1.955|1.000 0.123,0.854 0.299,0.854 0.403,0.844 0.422,0.837 0.468,0.821 0.494,0.827 0.526,0.807 0.526,0.801 0.539,0.814 0.578,0.781 0.578,0.774 0.591,0.787 0.617,0.791 0.649,0.767 0.656,0.738 0.630,0.731 0.643,0.754 0.708,0.751 0.727,0.708 0.708,0.688 0.682,0.681 0.695,0.698 0.753,0.694 0.779,0.641 0.740,0.621 0.701,0.615 0.701,0.611 0.727,0.601 0.734,0.571 0.708,0.548 0.662,0.518 0.656,0.485 0.604,0.445 0.481,0.392 0.442,0.375 0.383,0.355 0.409,0.306 0.409,0.276 0.487,0.272 0.532,0.256 0.565,0.252 0.643,0.243 0.623,0.229 0.649,0.229 0.688,0.219 0.656,0.216 0.695,0.199 0.695,0.203 0.753,0.176 0.786,0.176 0.831,0.163 0.857,0.166 0.883,0.156 0.916,0.156 1.000,0.146 1.000,0.140 0.974,0.140 0.890,0.150 0.786,0.173 0.649,0.219 0.468,0.236 0.435,0.236 0.409,0.223 0.422,0.216 0.455,0.206 0.435,0.193 0.455,0.196 0.500,0.189 0.513,0.156 0.500,0.150 0.513,0.150 0.539,0.126 0.513,0.120 0.526,0.120 0.552,0.103 0.539,0.096 0.552,0.100 0.578,0.093 0.591,0.080 0.584,0.073 0.610,0.063 0.597,0.056 0.610,0.060 0.649,0.033 0.669,0.040 0.688,0.030 0.714,0.027 0.792,0.010 0.786,0.000 0.760,0.000 0.669,0.033 0.545,0.113 0.409,0.199 0.318,0.236 0.292,0.243 0.260,0.233 0.227,0.233 0.182,0.249 0.156,0.276 0.156,0.299 0.201,0.395 0.188,0.409 0.175,0.482 0.175,0.502 0.195,0.532 0.195,0.545 0.214,0.581 0.214,0.595 0.234,0.648 0.247,0.698 0.279,0.791 0.279,0.797 0.266,0.791 0.214,0.794 0.000,0.801 0.000,0.804 0.039,0.821 0.078,0.834 0.052,0.837 0.058,0.834 0.097,0.844 0.130,0.854 0.130,0.854 0.188,0.860 0.201,0.887 0.182,0.900 0.156,0.907 0.175,0.937 0.169,0.997 0.117",
       "ancestroCientifico": "",
@@ -628,7 +628,7 @@
       "notasComportamiento": "Forma manadas de 10 a 20 individuos que defienden su territorio activamente, llegando a enfrentar leones con sus cuernos.",
       "tipoSilueta": "CANIDO",
       "ancestroCientifico": "",
-      "imagenPortada": "",
+      "imagenPortada": "hippotragus_equinus_portada.webp",
       "galeria": [],
       "ubicaciones": [
         {
@@ -663,7 +663,7 @@
       "notasComportamiento": "Se creyó extinto durante la guerra civil angoleña hasta ser redescubierto en 2005 en el Parque Nacional Cangandala.",
       "tipoSilueta": "CANIDO",
       "ancestroCientifico": "",
-      "imagenPortada": "",
+      "imagenPortada": "hippotragus_niger_variani_portada.webp",
       "galeria": [],
       "ubicaciones": [
         {
@@ -698,7 +698,7 @@
       "notasComportamiento": "Su enorme nariz filtra el polvo estepario en verano y calienta el aire helado de -40 °C en invierno durante migraciones de cientos de kilómetros.",
       "tipoSilueta": "CANIDO",
       "ancestroCientifico": "",
-      "imagenPortada": "",
+      "imagenPortada": "saiga_tatarica_portada.webp",
       "galeria": [],
       "ubicaciones": [
         {
@@ -733,7 +733,7 @@
       "notasComportamiento": "Al detectar peligro se queda completamente inmóvil fundiéndose con la arenisca y salta más de dos metros desde posición parada.",
       "tipoSilueta": "CANIDO",
       "ancestroCientifico": "",
-      "imagenPortada": "",
+      "imagenPortada": "ammotragus_lervia_portada.webp",
       "galeria": [],
       "ubicaciones": [
         {
@@ -766,7 +766,7 @@
       "cubiertaCorporal": "Exoesqueleto segmentado compuesto por unos 30 tergitos articulados",
       "descripcionFisica": "El invertebrado terrestre más largo de todos los tiempos; su cuerpo aplanado y ancho estaba protegido por placas dorsales lobuladas y decenas de pares de patas.",
       "notasComportamiento": "Se alimentaba de materia vegetal en descomposición, esporas y helechos en una atmósfera rica en oxígeno.",
-      "imagenPortada": "",
+      "imagenPortada": "arthropleura_armata_portada.webp",
       "tipoSilueta": "MIRIAPODO",
       "siluetaPersonalizada": "V1:3.571|0.003 0.345,0.013 0.464,0.047 0.595,0.070 0.595,0.070 0.643,0.083 0.679,0.103 0.655,0.107 0.726,0.137 0.702,0.137 0.762,0.143 0.786,0.167 0.750,0.170 0.821,0.203 0.798,0.210 0.881,0.233 0.833,0.240 0.905,0.247 0.881,0.257 0.893,0.277 0.869,0.283 0.940,0.310 0.905,0.320 0.976,0.327 0.917,0.337 0.940,0.357 0.929,0.360 0.988,0.367 0.988,0.370 0.952,0.390 0.940,0.397 1.000,0.403 1.000,0.413 0.929,0.423 0.964,0.440 0.929,0.457 1.000,0.457 0.964,0.477 0.905,0.490 0.988,0.490 0.917,0.507 0.905,0.520 0.845,0.530 0.857,0.540 0.929,0.540 0.833,0.553 0.786,0.573 0.869,0.570 0.762,0.587 0.690,0.610 0.762,0.607 0.631,0.617 0.619,0.633 0.679,0.637 0.667,0.627 0.571,0.630 0.548,0.653 0.619,0.650 0.500,0.667 0.488,0.680 0.548,0.687 0.512,0.697 0.512,0.693 0.464,0.713 0.393,0.727 0.476,0.733 0.452,0.743 0.476,0.753 0.345,0.777 0.405,0.780 0.476,0.793 0.345,0.820 0.393,0.820 0.476,0.827 0.476,0.830 0.357,0.863 0.310,0.893 0.345,0.940 0.310,0.987 0.417,0.990 0.405,0.980 0.369,0.937 0.274,0.927 0.214,0.950 0.155,0.980 0.179,1.000 0.167,0.990 0.155,0.940 0.131,0.923 0.179,0.910 0.179,0.830 0.024,0.790 0.000,0.713 0.012,0.687 0.060,0.670 0.060,0.630 0.143,0.547 0.440,0.503 0.524,0.460 0.536,0.450 0.560,0.430 0.536,0.403 0.548,0.397 0.524,0.373 0.536,0.367 0.512,0.347 0.524,0.337 0.488,0.320 0.500,0.310 0.464,0.297 0.476,0.283 0.429,0.267 0.440,0.260 0.405,0.247 0.417,0.237 0.369,0.227 0.381,0.217 0.333,0.210 0.345,0.200 0.298,0.167 0.262,0.133 0.167,0.120 0.167,0.070 0.083,0.043 0.095,0.027 0.143,0.023 0.190,0.007 0.238,0.000 0.298",
       "ancestroCientifico": "Anomalocaris canadensis",
@@ -811,7 +811,7 @@
       "notasComportamiento": "Se enterraba casi por completo en el sedimento dejando solo sus ojos periscópicos afuera para detectar depredadores.",
       "tipoSilueta": "EURIPTERIDO",
       "ancestroCientifico": "",
-      "imagenPortada": "",
+      "imagenPortada": "asaphus_kowalewskii_portada.webp",
       "galeria": [],
       "ubicaciones": [
         {
@@ -846,7 +846,7 @@
       "notasComportamiento": "Capaz de correr a 70 km/h sobre lava y grava ardiente y soportar pérdidas de agua que serían letales para otros mamíferos.",
       "tipoSilueta": "CANIDO",
       "ancestroCientifico": "",
-      "imagenPortada": "",
+      "imagenPortada": "equus_africanus_somaliensis_portada.webp",
       "galeria": [],
       "ubicaciones": [
         {
@@ -916,7 +916,7 @@
       "notasComportamiento": "Se desplazaba cerca del fondo marino succionando detritos y microorganismos mientras su coraza lo protegía de euripteridos.",
       "tipoSilueta": "PLACODERMO",
       "ancestroCientifico": "",
-      "imagenPortada": "",
+      "imagenPortada": "astraspis_desiderata_portada.webp",
       "galeria": [],
       "ubicaciones": [
         {
@@ -16470,5 +16470,6 @@
         }
       ]
     }
-  ]
+  ],
+  "actualizadoEn": "2026-12-31"
 }
