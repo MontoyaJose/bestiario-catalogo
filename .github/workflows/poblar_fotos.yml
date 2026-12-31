@@ -1,0 +1,97 @@
+name: Poblar Fotos Oficiales (Wikimedia -> GitHub)
+
+on:
+  workflow_dispatch:
+    inputs:
+      limite:
+        description: 'Cantidad máxima de especies por ejecución (0 = todas las faltantes)'
+        required: false
+        default: '50'
+        type: choice
+        options:
+          - '25'
+          - '50'
+          - '100'
+          - '200'
+          - '0'
+      filtro:
+        description: 'Qué especies procesar'
+        required: false
+        default: 'todas'
+        type: choice
+        options:
+          - 'todas'
+          - 'solo_actuales'
+          - 'solo_extintas'
+      especie:
+        description: 'Nombre científico específico (opcional; dejar vacío para lote normal)'
+        required: false
+        default: ''
+        type: string
+      dry_run:
+        description: 'Solo simular búsqueda (sin guardar fotos ni modificar catalogo_oficial.json)'
+        required: false
+        default: false
+        type: boolean
+
+permissions:
+  contents: write
+
+concurrency:
+  group: sync-catalogo-bestiario
+  cancel-in-progress: false
+
+jobs:
+  poblar-fotos-wikimedia:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Clonar repositorio del catálogo
+        uses: actions/checkout@v4
+
+      - name: Configurar Python 3.11
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Instalar dependencias (requests y pillow)
+        run: pip install --no-cache-dir requests pillow
+
+      - name: Descargar y optimizar fotos libres en WebP
+        env:
+          INPUT_LIMITE: ${{ github.event.inputs.limite || '50' }}
+          INPUT_FILTRO: ${{ github.event.inputs.filtro || 'todas' }}
+          INPUT_ESPECIE: ${{ github.event.inputs.especie || '' }}
+          INPUT_DRY_RUN: ${{ github.event.inputs.dry_run || 'false' }}
+        run: |
+          ARGS="--limite ${INPUT_LIMITE} --pausa 0.6 --guardar-cada 15"
+          if [ "${INPUT_FILTRO}" = "solo_actuales" ]; then
+            ARGS="${ARGS} --solo-actuales"
+          elif [ "${INPUT_FILTRO}" = "solo_extintas" ]; then
+            ARGS="${ARGS} --solo-extintas"
+          fi
+          if [ "${INPUT_DRY_RUN}" = "true" ]; then
+            ARGS="${ARGS} --dry-run"
+          fi
+          if [ -n "${INPUT_ESPECIE}" ]; then
+            python scripts/poblar_fotos_wikimedia.py ${ARGS} --especie "${INPUT_ESPECIE}"
+          else
+            python scripts/poblar_fotos_wikimedia.py ${ARGS}
+          fi
+
+      - name: Confirmar y subir fotos nuevas al repositorio
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+
+          git add catalogo_oficial.json
+          if [ -d "imagenes" ]; then
+            git add imagenes/
+          fi
+
+          if git diff --cached --quiet; then
+            echo "Sin fotos nuevas para subir a GitHub."
+          else
+            git commit -m "chore(catalogo): poblar fotos oficiales WebP desde Wikimedia Commons"
+            git push
+          fi
